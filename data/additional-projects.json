@@ -1,0 +1,97 @@
+[
+  {
+    "project_title": "Small Things, Big Stories",
+    "brand_ko": "피그랩",
+    "brand_en": "PIGLAB",
+    "festival_url": "https://seoul.designfestival.co.kr/exhibitor/piglab-2/",
+    "year": 2026,
+    "kind_ko": "생활용품 · 서울디자인어워드",
+    "description_ko": "택배를 열고, 병뚜껑을 따고, 책상을 정리하는 도구에 멸종위기 동물의 생김새를 담았다. 달팽이 커터에는 폐목재를, 바다거북 오프너에는 폐어망에서 얻은 나일론을 써 재료가 나온 환경과 동물을 연결했다. 2026년 서울디자인어워드에 소개됐다.",
+    "source_url": "https://www.seouldesignaward.or.kr/winners/2026/a-sustainable-design-project",
+    "source_label": "서울디자인어워드 2026 프로젝트 기록",
+    "image_path": "data/additional-images/piglab.jpg",
+    "image_source_url": "https://www.seouldesignaward.or.kr/images/winners/2026/slide/a_sustainable_design_Final1.jpg",
+    "image_credit": "피그랩 · 서울디자인어워드",
+    "image_caption_ko": "달팽이 언박싱 커터, 거북이 보틀 오프너, 딱따구리 연필꽂이.",
+    "detail_images": [
+      {
+        "image_path": "data/additional-images/piglab-detail.jpg",
+        "image_source_url": "https://www.seouldesignaward.or.kr/images/winners/2026/slide/a_sustainable_design_Process2.jpg",
+        "image_credit": "피그랩 · 서울디자인어워드",
+        "image_caption_ko": "폐목재와 폐어망, 칫솔 생산 과정에서 남은 플라스틱이 도구의 재료가 된다."
+      }
+    ]
+  },
+  {
+    "project_title": "WEEK ON PAGE 2026",
+    "brand_ko": "오첵",
+    "brand_en": "O-CHECK",
+    "festival_url": "https://seoul.designfestival.co.kr/exhibitor/o-check/",
+    "year": 2026,
+    "date_label": "2026년판",
+    "kind_ko": "문구 · 날짜형 다이어리",
+    "description_ko": "일주일을 한 페이지에 펼쳐 쓰는 2026년판 다이어리. 길고 좁은 표지에 제목과 연도를 작게 두고, 연두와 연보라처럼 서로 다른 색으로 표지의 인상을 나눴다.",
+    "source_url": "https://ocheckdesign.cafe24.com/shop2/product/detail.html?product_no=1169",
+    "source_label": "오첵 공식 스토어",
+    "image_path": "data/additional-images/ocheck.jpg",
+    "image_source_url": "https://ocheckdesign.cafe24.com/web/product/big/202512/19786dc492531c77b9376135b89a7f00.jpg",
+    "image_credit": "오첵",
+    "image_caption_ko": "연두, 크림, 연보라 표지의 2026년판.",
+    "detail_images": [
+      {
+        "image_path": "data/additional-images/ocheck-detail.jpg",
+        "image_source_url": "https://ocheckdesign.cafe24.com/web/product/extra/big/202512/70a0d93c165568f3445f675031e5aa71.jpg",
+        "image_credit": "오첵",
+        "image_caption_ko": "표지 상단에 작게 인쇄한 제품명과 연도."
+      }
+    ]
+  },
+  {
+    "project_title": "마이크로 잉어연적",
+    "brand_ko": "도아세",
+    "brand_en": "Doahse Ceramics",
+    "festival_url": "https://seoul.designfestival.co.kr/exhibitor/doahse-ceramics-2/",
+    "year": 2026,
+    "kind_ko": "도자기 · 미니어처",
+    "description_ko": "이슬애가 백자 흙을 손으로 빚어 잉어의 입술, 수염, 지느러미를 작게 새겼다. 흙의 질감을 남긴 무광, 투명 유약을 입힌 유광, 목걸이에 달 수 있는 펜던트 형태를 2026년 10월 함께 공개했다.",
+    "source_url": "https://www.instagram.com/p/De6iToemENx/",
+    "source_label": "도아세의 2026년 10월 작업 공개",
+    "secondary_source_url": "https://imginn.com/p/De6iToemENx/",
+    "image_path": "data/additional-images/doahse-ceramics.jpg",
+    "image_source_url": "https://seoul.designfestival.co.kr/wp-content/uploads/2026/11/KakaoTalk_20261125_025850291.png",
+    "image_credit": "도아세 · 서울디자인페스티벌",
+    "image_caption_ko": "지느러미와 몸통에 푸른 무늬를 그린 작은 잉어연적.",
+    "detail_images": [
+      {
+        "image_path": "data/additional-images/doahse-ceramics-detail.jpg",
+        "image_source_url": "https://seoul.designfestival.co.kr/wp-content/uploads/2026/11/IMG_8308.jpg",
+        "image_credit": "도아세 · 서울디자인페스티벌",
+        "image_caption_ko": "작은 도자기 오브제를 투명한 지퍼백 키링에 담은 모습."
+      }
+    ]
+  },
+  {
+    "project_title": "SAMSUNG CES 2025",
+    "brand_ko": "라보토리",
+    "brand_en": "LABOTORY",
+    "festival_url": "https://seoul.designfestival.co.kr/exhibitor/labotory-2/",
+    "year": 2025,
+    "kind_ko": "공간 디자인 · 전시",
+    "description_ko": "라보토리와 제일기획이 CES 2025 삼성전자 전시관을 설계했다. ‘AI Home’ 구역에 서로 다른 생활 장면을 놓고, ‘Beyond Home’ 구역에는 빛과 데이터의 흐름으로 집 밖 도시까지 이어지는 연결을 표현했다.",
+    "source_url": "https://labotory.com/project/samsung-ces-2025/",
+    "source_label": "라보토리 프로젝트 기록",
+    "secondary_source_url": "https://news.samsung.com/global/ces-2025-home-of-the-future-samsung-redefines-the-standard-for-smart-homes",
+    "image_path": "data/additional-images/labotory-ces.jpg",
+    "image_source_url": "https://img.global.news.samsung.com/global/wp-content/uploads/2025/01/Samsung-Digital-Appliances-CES-2025-Home-AI-Main-Event-Sketch_main1.jpg",
+    "image_credit": "삼성전자 뉴스룸",
+    "image_caption_ko": "생활 장면별로 나뉜 삼성전자 CES 2025 전시관.",
+    "detail_images": [
+      {
+        "image_path": "data/additional-images/labotory-ces-detail.jpg",
+        "image_source_url": "https://img.global.news.samsung.com/global/wp-content/uploads/2025/01/Samsung-Digital-Appliances-CES-2025-Home-AI-Main-Event-Sketch_main2.jpg",
+        "image_credit": "삼성전자 뉴스룸",
+        "image_caption_ko": "가정의 에너지 사용을 다룬 ‘Home for Efficiency’ 구역."
+      }
+    ]
+  }
+]

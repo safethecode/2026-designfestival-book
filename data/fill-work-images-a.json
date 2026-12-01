@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "gwangmyeong-c-f",
+    "source_url": "https://www.gmcf.or.kr/Community/BoardNotice/Details?articleId=233779",
+    "images": [
+      {
+        "path": "data/fill-work-images-a/gwangmyeong-event-poster.jpg",
+        "url": "https://www.gmcf.or.kr/Down/Board/202611/%EC%84%9C%EB%94%94%ED%8E%98_%ED%99%8D%EB%B3%B4_%ED%8F%AC%EC%8A%A4%ED%84%B0_1_1.png",
+        "credit": "광명문화재단"
+      },
+      {
+        "path": "data/fill-work-images-a/gwangmyeong-space-guide.jpg",
+        "url": "https://www.gmcf.or.kr/Down/Board/202611/%EC%84%9C%EB%94%94%ED%8E%98_%ED%99%8D%EB%B3%B4_%ED%8F%AC%EC%8A%A4%ED%84%B0_4.png",
+        "credit": "광명문화재단"
+      }
+    ]
+  },
+  {
+    "slug": "rla-arelei",
+    "source_url": "https://www.rla.kr/shop/?idx=181",
+    "images": [
+      {
+        "path": "data/fill-work-images-a/rla-jacquard-detail.jpg",
+        "url": "https://cdn-optimized.imweb.me/upload/S202305161d6c24864aea0/024563dda195f.jpg?w=1024",
+        "credit": "아렐레이"
+      },
+      {
+        "path": "data/fill-work-images-a/rla-jacquard-styling.jpg",
+        "url": "https://cdn.imweb.me/upload/S202305161d6c24864aea0/de900cfde5603.jpg",
+        "credit": "아렐레이"
+      }
+    ]
+  },
+  {
+    "slug": "starlight-chungha",
+    "source_url": "https://company.lottechilsung.co.kr/kor/product/cheongju/contentsid/836/index.do",
+    "images": [
+      {
+        "path": "data/fill-work-images-a/starlight-chungha-original.jpg",
+        "url": "https://company.lottechilsung.co.kr/common/images/lyPopProd_alcohol03List06.jpg",
+        "credit": "롯데칠성음료"
+      },
+      {
+        "path": "data/fill-work-images-a/starlight-chungha-rose.jpg",
+        "url": "https://company.lottechilsung.co.kr/common/images/lyPopProd_alcohol03List07.jpg",
+        "credit": "롯데칠성음료"
+      }
+    ]
+  }
+]

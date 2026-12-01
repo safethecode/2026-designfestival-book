@@ -1,0 +1,264 @@
+[
+  {
+    "project_title": "디자인하우스 50주년 〈막, 크리에이티브!〉",
+    "brand_ko": "일상의실천",
+    "brand_en": "Everyday Practice",
+    "festival_url": "https://seoul.designfestival.co.kr/exhibitor/everyday-practice/",
+    "year": 2026,
+    "kind_ko": "그래픽 아이덴티티",
+    "description_ko": "고딕의 곧은 획, 명조의 맺음, 붓글씨의 선을 한 글자 ‘막’에 모았다. 기하학 무늬와 단청의 색, 분홍색 털 등 다양한 모습으로 바뀌는 이 글자는 디자인하우스 50주년 캠페인에서 제25회 서울디자인페스티벌의 시각물로 이어졌다.",
+    "source_url": "https://everyday-practice.com/%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%98%EC%9A%B0%EC%8A%A4-50%EC%A3%BC%EB%85%84-%E3%80%88%EB%A7%89-%ED%81%AC%EB%A6%AC%EC%97%90%EC%9D%B4%ED%8B%B0%EB%B8%8C%E3%80%89/",
+    "source_label": "일상의실천 포트폴리오",
+    "image_path": "data/research-images/everyday-practice-mak.jpg",
+    "image_source_url": "https://everyday-practice.com/wp-content/uploads/2026/11/Mak_INS_2-768x1024.jpg",
+    "image_credit": "일상의실천",
+    "image_caption_ko": "서로 다른 패턴을 겹쳐 만든 ‘막’ 포스터.",
+    "detail_images": [
+      {
+        "image_path": "data/research-images/everyday-practice-mak-detail.jpg",
+        "image_source_url": "https://everyday-practice.com/wp-content/uploads/2026/11/Mak_INS_4-768x1024.jpg",
+        "image_credit": "일상의실천",
+        "image_caption_ko": "색과 선을 바꾸어 만든 ‘막’의 변주."
+      }
+    ]
+  },
+  {
+    "project_title": "오설록 티 라이브러리",
+    "brand_ko": "더블유지앤비",
+    "brand_en": "WGNB",
+    "festival_url": "https://seoul.designfestival.co.kr/exhibitor/wgnb/",
+    "year": 2026,
+    "kind_ko": "공간 디자인",
+    "description_ko": "제주 한남차밭의 티팩토리에 들어선 공간. 열두 개의 서가를 중심으로 찻잎의 재배와 제다, 한 잔의 차가 되기까지의 과정을 풀어냈다. 방문객은 재료를 보고 향을 맡으며 오설록이 축적한 차의 기록을 살펴볼 수 있다.",
+    "source_url": "https://wgnb.kr/project/osulloc-tea-library/",
+    "source_label": "WGNB 포트폴리오",
+    "image_path": "data/research-images/wgnb-osulloc.jpg",
+    "image_source_url": "https://i0.wp.com/wgnb.kr/wp-content/uploads/2026/08/2Q3A1824.jpg?fit=1920%2C1281&ssl=1",
+    "image_credit": "최용준 촬영 · 오설록 제공",
+    "image_caption_ko": "제주 한남차밭 티라이브러리 내부.",
+    "detail_images": [
+      {
+        "image_path": "data/research-images/wgnb-osulloc-detail.jpg",
+        "image_source_url": "https://i0.wp.com/wgnb.kr/wp-content/uploads/2026/08/2Q3A0026.jpg?fit=1561%2C2048&ssl=1",
+        "image_credit": "최용준 촬영 · 오설록 제공",
+        "image_caption_ko": "차의 재료와 기록을 살펴보는 서가."
+      }
+    ],
+    "year_source_url": "https://araby.kr/Works"
+  },
+  {
+    "project_title": "토리든 다이브인·밸런스풀 시딩 키트",
+    "brand_ko": "(주)헤즈",
+    "brand_en": "HEAZ",
+    "festival_url": "https://seoul.designfestival.co.kr/exhibitor/heaz-10/",
+    "year": 2025,
+    "kind_ko": "패키지 디자인",
+    "description_ko": "토리든의 두 스킨케어 라인을 소개하는 노트북 형태의 홍보 키트. 뚜껑을 열면 예·아니요로 답하는 게임이 시작되고, 서로 다른 두 캐릭터가 답변에 맞는 제품 라인을 안내한다.",
+    "source_url": "https://heaz.com/WORK/?bmode=view&idx=171361896",
+    "source_label": "HEAZ 공식 포트폴리오",
+    "image_path": "data/research-images/heaz-torriden.jpg",
+    "image_source_url": "https://cdn.imweb.me/thumbnail/20260519/9e44cd90c27fd.jpg",
+    "image_credit": "JUNGHUN YEOM 촬영 · HEAZ",
+    "image_caption_ko": "열면 노트북처럼 펼쳐지는 토리든 시딩 키트.",
+    "detail_images": [
+      {
+        "image_path": "data/research-images/heaz-torriden-detail.jpg",
+        "image_source_url": "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/35ed0e245516629.69c4c1bcabd62.jpg",
+        "image_credit": "JUNGHUN YEOM 촬영 · HEAZ",
+        "image_caption_ko": "예·아니요 게임으로 두 제품 라인을 살펴보는 구성."
+      }
+    ]
+  },
+  {
+    "project_title": "알터 체어",
+    "brand_ko": "에스더블유앤에이",
+    "brand_en": "SWNA",
+    "festival_url": "https://seoul.designfestival.co.kr/exhibitor/swna/",
+    "year": 2024,
+    "kind_ko": "가구 디자인",
+    "description_ko": "레어로우의 10주년 전시를 위해 만든 의자. 등판과 좌판을 교체할 수 있어 열 가지 색을 100가지로 조합할 수 있다. 2024년 〈10 COLORS〉에서 선보인 뒤 2026 서울디자인페스티벌에도 소개됐다.",
+    "source_url": "https://rareraw.com/skin-skin16/board/gallery/read.html?board_no=16&no=9979&page=7",
+    "source_label": "레어로우 10주년 전시 기록",
+    "image_path": "data/research-images/swna-alter-chair.jpg",
+    "image_source_url": "https://rareraw.com/web/upload/NNEditor/20241118/L1004371_1-2.jpg",
+    "image_credit": "레어로우",
+    "image_caption_ko": "2024년 〈10 COLORS〉에 전시된 알터 체어와 교체용 부품.",
+    "detail_images": []
+  },
+  {
+    "project_title": "폴드 6개월 다이어리",
+    "brand_ko": "컴포지션스튜디오",
+    "brand_en": "COMPOSITION STUDIO",
+    "festival_url": "https://seoul.designfestival.co.kr/exhibitor/composition-studio/",
+    "year": null,
+    "kind_ko": "문구",
+    "description_ko": "오독과 함께 만든 반년치 다이어리. 서로 다른 패턴의 두 표지를 선보였으며, 펼친 내지는 날짜와 메모를 함께 기록할 수 있게 구성했다.",
+    "source_url": "https://www.compositionstudio.kr/shop_view?idx=232",
+    "source_label": "컴포지션스튜디오 공식 제품 페이지",
+    "image_path": "data/research-images/composition-fold-diary.jpg",
+    "image_source_url": "https://cdn.imweb.me/upload/S20220111870467b096fae/a6a0d8c0e189c.jpg",
+    "image_credit": "컴포지션스튜디오",
+    "image_caption_ko": "두 가지 표지를 나란히 놓은 폴드 다이어리.",
+    "detail_images": [
+      {
+        "image_path": "data/research-images/composition-fold-diary-detail.jpg",
+        "image_source_url": "https://cdn.imweb.me/upload/S20220111870467b096fae/dc9340c328b93.jpg",
+        "image_credit": "컴포지션스튜디오",
+        "image_caption_ko": "펼친 다이어리의 기록 지면."
+      }
+    ]
+  },
+  {
+    "project_title": "Poetry House",
+    "brand_ko": "페페하우스",
+    "brand_en": "FEFEHAUS",
+    "festival_url": "https://seoul.designfestival.co.kr/exhibitor/fefehaus/",
+    "year": 2025,
+    "kind_ko": "리빙 오브제",
+    "description_ko": "작은 집을 닮은 오브제에 좋아하는 장면을 담는 디자인. 3D 프린팅한 형태를 후가공해 제작하며, 2025년 텀블벅에서 공개한 뒤 2026 서울디자인페스티벌에도 선보였다.",
+    "source_url": "https://www.fefehaus.com/PoetryHouse/?idx=60",
+    "source_label": "페페하우스 공식 제품 페이지",
+    "image_path": "data/research-images/fefehaus-poetry-house.jpg",
+    "image_source_url": "https://cdn.imweb.me/upload/S202511060dd21a1d849a6/46609625152c2.jpg",
+    "image_credit": "페페하우스",
+    "image_caption_ko": "책장 위에 놓인 흰색 Poetry House.",
+    "detail_images": [
+      {
+        "image_path": "data/research-images/fefehaus-poetry-house-detail.jpg",
+        "image_source_url": "https://cdn.imweb.me/upload/S202511060dd21a1d849a6/59fb1b0477d78.jpg",
+        "image_credit": "페페하우스",
+        "image_caption_ko": "다른 색으로 연출한 Poetry House."
+      }
+    ],
+    "year_source_url": "https://tumblbug.com/fefehaus"
+  },
+  {
+    "project_title": "〈공산품미학〉",
+    "brand_ko": "전산정물(電算靜物)",
+    "brand_en": "Digital Still Life",
+    "festival_url": "https://seoul.designfestival.co.kr/exhibitor/digital-still-life/",
+    "year": 2024,
+    "kind_ko": "전시 · 회화",
+    "description_ko": "서울디자인재단이 DDP에서 연 전시. 김성곤이 모은 공산품과 정물화를 함께 선보였다. 사물의 형태를 디지털로 살펴본 뒤 캔버스에 옮기는 ‘전산정물’은 카메라와 문구처럼 익숙한 물건을 다시 보게 한다.",
+    "source_url": "https://www.mcst.go.kr/site/s_culture/culture/cultureView.jsp?pSeq=46015",
+    "source_label": "문화체육관광부 전시 기록",
+    "image_path": "data/research-images/digital-still-life-industrial-aesthetics.jpg",
+    "image_source_url": "https://www.mcst.go.kr/attachFiles/cultureInfoCourt/monthServ/1730684933051.jpg",
+    "image_credit": "서울디자인재단 전시 포스터 · 문화체육관광부",
+    "image_caption_ko": "〈공산품미학〉 전시 포스터.",
+    "detail_images": [],
+    "date_label": "2024–2025"
+  },
+  {
+    "project_title": "대구간송미술관 미인도실",
+    "brand_ko": "더블유지앤비",
+    "brand_en": "WGNB",
+    "festival_url": "https://seoul.designfestival.co.kr/exhibitor/wgnb/",
+    "year": 2026,
+    "kind_ko": "공간 디자인",
+    "description_ko": "조선 시대 문방에서 그림을 마주하던 경험을 작은 방의 규모와 동선으로 풀어냈다. 한지로 감싼 방 한가운데에 신윤복의 〈미인도〉 한 점을 두어 관람객의 시선이 작품에 머무르게 했다.",
+    "source_url": "https://wgnb.kr/project/kansong-art-museum/",
+    "source_label": "WGNB 포트폴리오",
+    "image_path": "data/research-images/wgnb-kansong.jpg",
+    "image_source_url": "https://i0.wp.com/wgnb.kr/wp-content/uploads/2026/07/2Q3A0229.jpg?fit=1920%2C1282&ssl=1",
+    "image_credit": "최용준 촬영 · WGNB",
+    "image_caption_ko": "대구간송미술관 미인도실로 이어지는 동선.",
+    "detail_images": [
+      {
+        "image_path": "data/research-images/wgnb-kansong-detail.jpg",
+        "image_source_url": "https://i0.wp.com/wgnb.kr/wp-content/uploads/2026/07/2Q3A0203_1.jpg?fit=1558%2C2048&ssl=1",
+        "image_credit": "최용준 촬영 · WGNB",
+        "image_caption_ko": "미인도실의 문턱과 한지로 둘러싼 작은 방."
+      }
+    ],
+    "year_source_url": "https://www.kansong.org/daegu/"
+  },
+  {
+    "project_title": "LED 신디사이저",
+    "brand_ko": "패턴플로우",
+    "brand_en": "Patternflow",
+    "festival_url": "https://seoul.designfestival.co.kr/exhibitor/patternflow/",
+    "year": 2026,
+    "kind_ko": "인터랙티브 미디어",
+    "description_ko": "노브 네 개를 돌리면 8,192개 LED 픽셀의 빛과 무늬가 손의 움직임에 따라 실시간으로 변한다. 작가 이승훈은 회로와 펌웨어를 공개해 누구나 직접 만들고 새로운 패턴을 나눌 수 있게 했다.",
+    "source_url": "https://patternflow.work/",
+    "source_label": "패턴플로우 공식 프로젝트",
+    "image_path": "data/research-images/patternflow-led-synthesizer.jpg",
+    "image_source_url": "https://patternflow.work/product_v2.jpg",
+    "image_credit": "패턴플로우",
+    "image_caption_ko": "노브 네 개를 돌려 빛의 패턴을 바꾸는 LED 신디사이저.",
+    "detail_images": []
+  },
+  {
+    "project_title": "스월 트레이",
+    "brand_ko": "오수민",
+    "brand_en": "Oh Sumin",
+    "festival_url": "https://seoul.designfestival.co.kr/exhibitor/oh-sumin/",
+    "year": 2026,
+    "kind_ko": "생활 오브제",
+    "description_ko": "시즈닝 오브제가 향로나 분재 받침으로 쓰이던 동아시아 목가구에서 가져온 곡선을 작은 트레이에 적용했다. 양 끝이 말린 형태는 뒤집어도 쓸 수 있고, 3D 프린터가 쌓아 올린 층이 빛을 받으면 결이 드러난다.",
+    "source_url": "https://seasoningobjet.com/product/swirl-tray/152/",
+    "source_label": "시즈닝 오브제 공식 제품 페이지",
+    "image_path": "data/research-images/oh-sumin-swirl-tray.jpg",
+    "image_source_url": "https://www.crafttrendfair.co.kr/img/ex/0114_2.jpg",
+    "image_credit": "시즈닝 오브제 · 2026 공예트렌드페어 제공",
+    "image_caption_ko": "양쪽 끝이 둥글게 말린 스월 트레이.",
+    "detail_images": [
+      {
+        "image_path": "data/research-images/oh-sumin-swirl-tray-detail.jpg",
+        "image_source_url": "https://seasoningobjet.com/web/product/big/202608/88bec283249809e80c0ab329f62d6a2f.jpg",
+        "image_credit": "시즈닝 오브제",
+        "image_caption_ko": "스월 트레이의 곡선이 보이는 측면."
+      }
+    ],
+    "year_source_url": "https://www.crafttrendfair.co.kr/en/exhibitors/0114/"
+  },
+  {
+    "project_title": "Hand sign series",
+    "brand_ko": "차미소랑",
+    "brand_en": "CHA MI SO RANG",
+    "festival_url": "https://seoul.designfestival.co.kr/exhibitor/cha-mi-so-rang-2/",
+    "year": 2026,
+    "kind_ko": "조명 · 오브제",
+    "description_ko": "손짓에서 가져온 형태가 사물의 표정이 된다. 손전등을 든 손을 모티브로 한 조명은 몸체를 휘어 빛이 향하는 방향을 연출하고, 촛대에는 양쪽으로 뻗은 팔을 더했다.",
+    "source_url": "https://design.co.kr/young-portfolio/180298/",
+    "source_label": "차미소랑 포트폴리오 · 디자인플러스",
+    "image_path": "data/research-images/cha-mi-so-rang-hand-sign.jpg",
+    "image_source_url": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/11/07015359/20261106165356-Flashlight-light-4x5-1.jpg",
+    "image_credit": "차미소랑 · 디자인플러스 포트폴리오",
+    "image_caption_ko": "손에 든 손전등의 움직임에서 출발한 조명.",
+    "detail_images": [
+      {
+        "image_path": "data/research-images/cha-mi-so-rang-hand-sign-detail.jpg",
+        "image_source_url": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/11/07015355/20261106165354-20261106_165354.jpg",
+        "image_credit": "차미소랑 · 디자인플러스 포트폴리오",
+        "image_caption_ko": "팔을 양쪽으로 펼친 촛대."
+      }
+    ],
+    "date_label": "2026 공개"
+  },
+  {
+    "project_title": "Burum Stool",
+    "brand_ko": "이승진",
+    "brand_en": "Jin Lee",
+    "festival_url": "https://seoul.designfestival.co.kr/exhibitor/jin-lee/",
+    "year": 2026,
+    "kind_ko": "가구 · 오브제",
+    "description_ko": "정월대보름에 견과를 깨는 부럼 풍습에서 출발한 스툴. 좌판 아래 받침에 호두를 올려두고 사람이 앉으면 몸의 무게로 호두가 깨진다. 익숙한 가구를 쓰는 동작에 옛 풍습을 직접 경험하는 방법을 더했다.",
+    "source_url": "https://design.co.kr/young-portfolio/burum-stool/",
+    "source_label": "이승진 포트폴리오 · 디자인플러스",
+    "image_path": "data/research-images/jin-lee-burum-stool.jpg",
+    "image_source_url": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/10/15055536/20261014205534-Burum-Stool_Jin-Lee_1.jpg",
+    "image_credit": "이승진 · 디자인플러스 포트폴리오",
+    "image_caption_ko": "노란 좌판과 스프링으로 구성된 Burum Stool.",
+    "detail_images": [
+      {
+        "image_path": "data/research-images/jin-lee-burum-stool-detail.jpg",
+        "image_source_url": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/10/15055541/20261014205539-Burum-Stool_Jin-Lee_3.jpg",
+        "image_credit": "이승진 · 디자인플러스 포트폴리오",
+        "image_caption_ko": "좌판 아래 받침 위에 올려둔 호두."
+      }
+    ],
+    "year_source_url": "https://museartchronicle.com/busan-connected-2026"
+  }
+]

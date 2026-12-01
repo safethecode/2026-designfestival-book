@@ -1,0 +1,1299 @@
+{
+  "source_url": "https://p.heypop.kr/curation/ys2enj",
+  "program_url": "https://seoul.designfestival.co.kr/sdf/spot/",
+  "crawled_at": "2026-11-30T22:44:22+09:00",
+  "year": 2026,
+  "period": {
+    "from": "2026-11-23",
+    "to": "2026-11-29"
+  },
+  "expected_count": 40,
+  "categories": {
+    "Experience": 14,
+    "Product": 7,
+    "Brand": 8,
+    "Space": 7,
+    "Local": 4
+  },
+  "spots": [
+    {
+      "number": 1,
+      "name_ko": "서울특별시교육청 정독도서관",
+      "address": "서울 종로구 북촌로5길 48",
+      "category": "Experience",
+      "description_ko": "서울특별시교육청정독도서관은 1977년 옛 경기고등학교 자리에 개관한 유서 깊은 도서관으로, 역사와 문화, 지식과 휴식이 어우러진 복합문화공간이다.\n50만여 권의 장서와 1만 8천여 점의 교육사료를 바탕으로 지식정보서비스를 제공하며, 학술DB와 전자도서관 등 디지털 서비스도 운영하고 있습니다. 노벨문학상 수상 작가와 작품을 만날 수 있는 노벨문학라운지를 비롯해 ‘책 읽는 정원’, 안국역 스마트도서관, 집옥재 작은도서관 등 특색 있는 공간과 서비스를 통해 독서와 문화의 경험을 확장한다.\n저자 북토크, 인문학 강좌, 음악회, 평생학습 프로그램 등 다채로운 프로그램을 운영하며, 잔디정원과 분수대, 등록문화재 건물이 어우러진 공간에서 도심 속 여유와 새로운 영감을 선사한다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EC%A0%95%EB%8F%85%EB%8F%84%EC%84%9C%EA%B4%80,37.58126545,126.98387006",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.58126545&lng=126.98387006&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EC%A0%95%EB%8F%85%EB%8F%84%EC%84%9C%EA%B4%80&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/1891702b-0446-4f3a-bf3d-f2cd7e9aa0c3.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F1891702b-0446-4f3a-bf3d-f2cd7e9aa0c3.jpg&w=1080&q=75",
+          "path": "data/spot-images/ce57266048f166d7.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 서울특별시교육청 정독도서관 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/97f39312-c2e0-485d-8197-0818d77ded82.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F97f39312-c2e0-485d-8197-0818d77ded82.jpg&w=1080&q=75",
+          "path": "data/spot-images/94483f356373a4dc.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 서울특별시교육청 정독도서관 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/dfc37ebe-1dab-4454-88c0-7c7caa573e95.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fdfc37ebe-1dab-4454-88c0-7c7caa573e95.jpg&w=1080&q=75",
+          "path": "data/spot-images/791301011020b632.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 서울특별시교육청 정독도서관 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name_ko": "간송미술관",
+      "address": "서울 성북구 성북로 102-11",
+      "category": "Experience",
+      "description_ko": "간송미술관은 1938년 한국 최초의 근대식 사립미술관으로 개관한 이래 지금까지 우리나라를 대표하는 사립미술관 중 한 곳으로 자리매김하고 있다.\n간송 컬렉션은 석조, 금속, 도예, 회화, 고서 등 6세기부터 20세기 초반에 걸친 한국의 고미술품과 서책으로 구성되어 있다.\n\n간송미술관은 문화를 통해 우리 민족의 정신을 지킨다는 '문화보국'의 건립이념으로도 유명하다.\n간송미술관을 건립한 간송 전형필(全鎣弼) 선생은 일제강점기부터 한국전쟁을 거치면서 한국 문화유산의 수호자로 여겨지는 우리나라 역사상 가장 유명한 미술 수집가 중 한 명이다.\n\n간송미술관의 대표 소장품에는 국보 12점, 보물 32점, 서울시 지정문화재 4점 등 수많은 중요 문화재들이 포함되어 있다.\n그 중에는 한글의 창제원리가 학술적으로 규명되어 한글의 과학성과 독창성을 입증하여 유네스코 세계기록문화유산에 등재된 훈민정음 해례본(국보 제70호)과 청자상감운학문매병(국보 제68호), 혜원 신윤복의 혜원전신첩(국보 제135호), 겸재 정선의 해악전신첩(보물 제1949호) 등 우리나라 문화사, 미술사를 대표하는 기준작들이 다수 포함되어 있다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EA%B0%84%EC%86%A1%EB%AF%B8%EC%88%A0%EA%B4%80,37.59446244,126.99623853",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.59446244&lng=126.99623853&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EA%B0%84%EC%86%A1%EB%AF%B8%EC%88%A0%EA%B4%80&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/1d45d0e3-519e-4450-a0f3-ad59190e816d.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F1d45d0e3-519e-4450-a0f3-ad59190e816d.jpg&w=1080&q=75",
+          "path": "data/spot-images/a61766b8beeab5dc.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 간송미술관 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/e46d94f8-d232-4b69-b1d2-8f4a08954026.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fe46d94f8-d232-4b69-b1d2-8f4a08954026.jpg&w=1080&q=75",
+          "path": "data/spot-images/b0d7b48c2fc3a621.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 간송미술관 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/f6a090b0-8186-4fde-8d03-cd56a50ca2a7.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Ff6a090b0-8186-4fde-8d03-cd56a50ca2a7.jpg&w=1080&q=75",
+          "path": "data/spot-images/c0e57d6932a9041a.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 간송미술관 - 이미지 3"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/e11fd694-1721-4424-92e4-679e9e8b7058.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fe11fd694-1721-4424-92e4-679e9e8b7058.jpg&w=1080&q=75",
+          "path": null,
+          "alt": "2026 SEOUL DESIGN SPOT : 간송미술관 - 이미지 4"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "name_ko": "서울공예박물관",
+      "address": "서울 종로구 율곡로3길 4",
+      "category": "Product",
+      "description_ko": "안국동에 위치한 한국 최초의 공립 공예박물관이다. 공예품뿐만 아니라, 공예를 둘러싼 지식, 기록, 사람, 환경 등을 연구하고 공유함으로써 공예가 지닌 기술적, 실용적, 예술적, 문화적 가치를 경험할 수 있는 역동적인 플랫폼을 목표로 한다. 전통부터 현대까지 다양한 시대와 분야를 아우르는 3만 2천여 점의 공예품과 공예 자료를 수집, 보유하고 있으며 공예 역사, 현대 공예, 지역 공예, 어린이 공예 등 다양한 전시와 프로그램, 자료와 시스템을 준비 중이다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%84%9C%EC%9A%B8%EA%B3%B5%EC%98%88%EB%B0%95%EB%AC%BC%EA%B4%80,37.57661119,126.98326134",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.57661119&lng=126.98326134&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%84%9C%EC%9A%B8%EA%B3%B5%EC%98%88%EB%B0%95%EB%AC%BC%EA%B4%80&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/cbf32957-c1c1-4d14-96a2-ae34c127b054.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fcbf32957-c1c1-4d14-96a2-ae34c127b054.jpg&w=1080&q=75",
+          "path": "data/spot-images/aff842e74a31ecfe.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 서울공예박물관 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/d917ce67-ca27-43f4-99c8-041037273797.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fd917ce67-ca27-43f4-99c8-041037273797.jpg&w=1080&q=75",
+          "path": "data/spot-images/9f77491405e3cd2a.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 서울공예박물관 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/a5fb7156-5ab0-4fc8-b858-35a631439251.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fa5fb7156-5ab0-4fc8-b858-35a631439251.jpg&w=1080&q=75",
+          "path": "data/spot-images/de38f19419f56e3d.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 서울공예박물관 - 이미지 3"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/7647aba5-6168-4bc8-9581-1886659d3c44.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F7647aba5-6168-4bc8-9581-1886659d3c44.jpg&w=1080&q=75",
+          "path": null,
+          "alt": "2026 SEOUL DESIGN SPOT : 서울공예박물관 - 이미지 4"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "name_ko": "갤러리 지우헌",
+      "address": "서울 종로구 북촌로11라길 13",
+      "category": "Experience",
+      "description_ko": "갤러리 지우헌은 ㈜디자인하우스에서 운영하는 전시공간으로 북촌 한옥마을에 위치하고 있다. 한옥을 개조한 독특한 구조로 전통적인 미감과 현대적인 편의성을 두루 갖추고 있으며, 2016년 서울시 우수한옥으로 선정되었을 만큼 뛰어난 건축미를 갖고 있다. 과거의 역사를 담고 있는 공간에서 현대미술을 조명하는 시공간적 특징을 가진 갤러리로서 동시대 미술의 흐름에 동참하며 국내·외 신진작가 발굴과 후원에 힘쓰고 있다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EA%B0%A4%EB%9F%AC%EB%A6%AC%20%EC%A7%80%EC%9A%B0%ED%97%8C,37.58338339,126.98299943",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.58338339&lng=126.98299943&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EA%B0%A4%EB%9F%AC%EB%A6%AC%20%EC%A7%80%EC%9A%B0%ED%97%8C&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/8316b579-6083-4976-8299-13aaf4daf683.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F8316b579-6083-4976-8299-13aaf4daf683.jpg&w=1080&q=75",
+          "path": "data/spot-images/44530c7bb56ec6ca.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 갤러리 지우헌 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/f5253376-b7b7-4980-8094-f5a583865026.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Ff5253376-b7b7-4980-8094-f5a583865026.jpg&w=1080&q=75",
+          "path": "data/spot-images/cf2f0d9816233895.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 갤러리 지우헌 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/e43f924f-3623-4a03-b43c-87d5d53f9eef.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fe43f924f-3623-4a03-b43c-87d5d53f9eef.jpg&w=1080&q=75",
+          "path": "data/spot-images/493e503c5c9267fc.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 갤러리 지우헌 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "name_ko": "편강 율 플래그십&티하우스",
+      "address": "서울 종로구 북촌로5가길 35-4",
+      "category": "Brand",
+      "description_ko": "편강율 플래그십 & 티하우스(Pyunkang Yul Flagship & Tea House)이다. 한국의 전통과 피부 철학이 만나는 유니크하고 아름다운 공간에서, 정성스럽게 선별한 특별한 차와 한방 솔루션을 경험할 수 있다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%ED%8E%B8%EA%B0%95%20%EC%9C%A8%20%ED%94%8C%EB%9E%98%EA%B7%B8%EC%8B%AD%26%ED%8B%B0%ED%95%98%EC%9A%B0%EC%8A%A4,37.58105531,126.98121902",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.58105531&lng=126.98121902&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%ED%8E%B8%EA%B0%95%20%EC%9C%A8%20%ED%94%8C%EB%9E%98%EA%B7%B8%EC%8B%AD%26%ED%8B%B0%ED%95%98%EC%9A%B0%EC%8A%A4&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/e514fcb0-781f-485c-a3f7-1cf386982bcb.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fe514fcb0-781f-485c-a3f7-1cf386982bcb.jpg&w=1080&q=75",
+          "path": "data/spot-images/5ca1aa1c8ce01c54.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 편강 율 플래그십&티하우스 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/dfacf658-ee83-4c68-86ee-ac34de9e49a1.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fdfacf658-ee83-4c68-86ee-ac34de9e49a1.jpg&w=1080&q=75",
+          "path": "data/spot-images/cba531dccd8a5e52.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 편강 율 플래그십&티하우스 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/6d780cad-794d-4c3f-a224-9e95a33c565c.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F6d780cad-794d-4c3f-a224-9e95a33c565c.jpg&w=1080&q=75",
+          "path": "data/spot-images/0afb3075ea413b19.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 편강 율 플래그십&티하우스 - 이미지 3"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/fe8e2c5d-c800-4ddb-bb65-08121f2d2b9f.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Ffe8e2c5d-c800-4ddb-bb65-08121f2d2b9f.jpg&w=1080&q=75",
+          "path": null,
+          "alt": "2026 SEOUL DESIGN SPOT : 편강 율 플래그십&티하우스 - 이미지 4"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "name_ko": "윤 성수",
+      "address": "서울 성동구 아차산로 66",
+      "category": "Brand",
+      "description_ko": "베를린에서 출발한 윤Yun은 기계적인 정교함과 아날로그의 따뜻함을 결합하여 동서양의 이질적인 느낌을 균형 있게 담아내는 한국의 아이웨어 브랜드다. 윤의 매장인 윤성수는 브랜드의 정체성을 바탕으로 한국의 미니멀리즘을 공간에 표현하고자 했다. 공간 디자인은 라보토리와 함께 완성했는데, 윤이 추구하는 가치이자 동양적 미니멀리즘의 중심이라 생각하는 ‘균형’이라는 키워드에 초점을 두었다. 마치 백자 안에 들어온 듯한 느낌이 들도록 천장을 곡선으로 마감하고 한국의 단색화에서 영감을 받은 색감과 질감을 활용했다. 매장과 카페에 경계를 두지 않고 공간이 이어지게 하여 시선과 동선이 자연스럽게 상호 교감할 수 있도록 설계한 것도 특징. 사실 브랜드의 지향점도 균형과 맞닿아 있다. 누군가에겐 안경이 일상의 필수 아이템인 만큼 기획부터 디자인, 제조까지 전 과정을 높은 수준에서 균형 있게 유지하려고 한다. 특히 군더더기 없는 타임리스 디자인을 위해 기성세대와 현세대의 조화, 빠름과 느림, 기술과 인간 협업의 균형을 맞춘 점이 눈길을 끈다. 참고로 윤성수는 인스토어 프로덕션 시스템In-store production system을 구비하고 있어 검안 이후 20분 안에 완제품 안경을 받아볼 수 있다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%9C%A4%20%EC%84%B1%EC%88%98,37.54564707,127.05144391",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.54564707&lng=127.05144391&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%9C%A4%20%EC%84%B1%EC%88%98&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/2a5274b2-ca59-4f3f-b506-09da4cf128d9.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F2a5274b2-ca59-4f3f-b506-09da4cf128d9.png&w=1080&q=75",
+          "path": "data/spot-images/dd2ee5b269b1665e.png",
+          "alt": "2026 SEOUL DESIGN SPOT : 윤 성수 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/44a57e90-bd89-4182-80c4-e368f84ca7c2.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F44a57e90-bd89-4182-80c4-e368f84ca7c2.png&w=1080&q=75",
+          "path": "data/spot-images/022bb375640470f4.png",
+          "alt": "2026 SEOUL DESIGN SPOT : 윤 성수 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/4979eb10-7774-4d7e-a113-b8d3ab3f3d50.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F4979eb10-7774-4d7e-a113-b8d3ab3f3d50.png&w=1080&q=75",
+          "path": "data/spot-images/53a81c6d3be74d20.png",
+          "alt": "2026 SEOUL DESIGN SPOT : 윤 성수 - 이미지 3"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/ea5d20d9-7b68-450b-a380-b34e2d57bcdd.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fea5d20d9-7b68-450b-a380-b34e2d57bcdd.png&w=1080&q=75",
+          "path": null,
+          "alt": "2026 SEOUL DESIGN SPOT : 윤 성수 - 이미지 4"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "name_ko": "호텔카푸치노 카페 카푸치노",
+      "address": "서울 강남구 봉은사로 155",
+      "category": "Space",
+      "description_ko": "호텔카푸치노 1층에 위치한 카페카푸치노는 여러 부티크 브랜드 및 아티스트들과의 컬래버레이션으로 탄생한 공간으로 카푸치노의 분위기를 가장 잘 느낄 수 있는 곳이다. 국내 신진 아티스트들의 작품들과 세계적인 디자이너의 가구들, 전세계에서 하나하나 세심하게 콜렉팅한 빈티지 소품과 가구들, 그리고 전세계에서 온 트렌디한 게스트들과 지역 주민들이 함께 서로 묘한 조화를 이루는 공간이다. 햇살 가득한 여유로운 오후, 카페카푸치노에서 다양한 음료와 베이커리를 즐겨볼 수 있다. 호텔 게스트 뿐 아니라 누구에게나 열린 공간이다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%ED%98%B8%ED%85%94%EC%B9%B4%ED%91%B8%EC%B9%98%EB%85%B8%20%EC%B9%B4%ED%8E%98%20%EC%B9%B4%ED%91%B8%EC%B9%98%EB%85%B8,37.50690009,127.03149632",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.50690009&lng=127.03149632&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%ED%98%B8%ED%85%94%EC%B9%B4%ED%91%B8%EC%B9%98%EB%85%B8%20%EC%B9%B4%ED%8E%98%20%EC%B9%B4%ED%91%B8%EC%B9%98%EB%85%B8&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/362ec47e-d943-4db8-bf74-7186cf81e313.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F362ec47e-d943-4db8-bf74-7186cf81e313.jpg&w=1080&q=75",
+          "path": "data/spot-images/bc540a08b2af522a.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 호텔카푸치노 카페 카푸치노 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/3b042b09-0b56-4b1c-bc00-d08592dab41a.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F3b042b09-0b56-4b1c-bc00-d08592dab41a.jpg&w=1080&q=75",
+          "path": "data/spot-images/23dc1ed741b5ca73.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 호텔카푸치노 카페 카푸치노 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/1803b0b7-dd6c-46f6-ba35-46609ae3489b.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F1803b0b7-dd6c-46f6-ba35-46609ae3489b.jpg&w=1080&q=75",
+          "path": "data/spot-images/c270664989b3a7d1.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 호텔카푸치노 카페 카푸치노 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "name_ko": "마하 한남",
+      "address": "서울 용산구 서빙고로91나길 85",
+      "category": "Space",
+      "description_ko": "마하건축사사무소가 직접 설계하고 운영하는 카페, 위스키바이다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EB%A7%88%ED%95%98%20%ED%95%9C%EB%82%A8,37.52449235,126.99608774",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.52449235&lng=126.99608774&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EB%A7%88%ED%95%98%20%ED%95%9C%EB%82%A8&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/342eb17d-b3d8-47f6-9b8c-d0a0b8d23242.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F342eb17d-b3d8-47f6-9b8c-d0a0b8d23242.jpg&w=1080&q=75",
+          "path": "data/spot-images/626aa1260cb79c85.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 마하 한남 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/9a206b02-b36a-4d80-93c0-51fac3712b7d.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F9a206b02-b36a-4d80-93c0-51fac3712b7d.jpg&w=1080&q=75",
+          "path": "data/spot-images/1304e38214bac3ea.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 마하 한남 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/bba57350-8977-4552-9bb8-d9338f2dbc7c.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fbba57350-8977-4552-9bb8-d9338f2dbc7c.jpg&w=1080&q=75",
+          "path": "data/spot-images/b52aff02a30e3032.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 마하 한남 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "name_ko": "피에스 센터",
+      "address": "서울 중구 창경궁로5다길 18",
+      "category": "Experience",
+      "description_ko": "PS CENTER는 2024년 을지로 철공소 골목에 문을 연 컨템포러리 갤러리다. 작가와의 적극적이고 입체적인 소통을 바탕으로 동시대를 대변하는 작품과 차별화된 큐레이팅을 선보이며 한국 미술 현장의 흐름과 동향을 파악할 수 있는 다양한 기획 전시를 선보이고 있다. 특히 재능 있는 신진 예술가와 원숙하고 기량이 뛰어난 한국 현대미술의 대가가 만나는 기획을 통해 역동적인 현대미술의 흐름 속에서 예술가가 독자적인 세계를 구축할 수 있는 발판을 마련한다. PS CENTER는 현대미술의 다채롭고 새로운 시선을 제시하고, 나아가 비서구적인 미술에서 한국의 가능성을 보여주는 작가와 함께 전시를 기획하며 한국미술 현장의 주요 플랫폼으로 발돋움하고 있다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%ED%94%BC%EC%97%90%EC%8A%A4%20%EC%84%BC%ED%84%B0%20,37.56774068,126.99659043",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.56774068&lng=126.99659043&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%ED%94%BC%EC%97%90%EC%8A%A4%20%EC%84%BC%ED%84%B0%20&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/39941eb5-9978-444e-80ab-348292c38a3a.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F39941eb5-9978-444e-80ab-348292c38a3a.jpg&w=1080&q=75",
+          "path": "data/spot-images/782971e408e3f125.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 피에스 센터  - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/010548e6-4a33-4f32-af90-203b5b2357cc.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F010548e6-4a33-4f32-af90-203b5b2357cc.jpg&w=1080&q=75",
+          "path": "data/spot-images/1e4d2e76247be5c9.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 피에스 센터  - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/c811922c-7e72-401f-a792-d8257542a6b4.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fc811922c-7e72-401f-a792-d8257542a6b4.jpg&w=1080&q=75",
+          "path": "data/spot-images/f1e2aae61e7fc47a.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 피에스 센터  - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "name_ko": "피디에프 서울",
+      "address": "서울 용산구 녹사평대로32길 16",
+      "category": "Brand",
+      "description_ko": "사진, 디자인, 패션 관련 해외 서적을 판매하는 아트북 편집숍이다. 촬영 대관 및 팝업스토어 그리고 전시 등 다양한 용도로 활용중인 멀티숍이다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%ED%94%BC%EB%94%94%EC%97%90%ED%94%84%20%EC%84%9C%EC%9A%B8,37.53347306,126.98971296",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.53347306&lng=126.98971296&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%ED%94%BC%EB%94%94%EC%97%90%ED%94%84%20%EC%84%9C%EC%9A%B8&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/fc003e54-1b4d-4578-9257-2d2770d6b8ae.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Ffc003e54-1b4d-4578-9257-2d2770d6b8ae.jpg&w=1080&q=75",
+          "path": "data/spot-images/db319447d29de537.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 피디에프 서울 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/148fbff2-8f06-48bc-ac4f-1fc80dbc609e.JPG",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F148fbff2-8f06-48bc-ac4f-1fc80dbc609e.JPG&w=1080&q=75",
+          "path": "data/spot-images/afa3f4e7ef86a54f.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 피디에프 서울 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/69855a5a-f545-4566-a5f0-c70db7273c81.JPG",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F69855a5a-f545-4566-a5f0-c70db7273c81.JPG&w=1080&q=75",
+          "path": "data/spot-images/fe8c7eb57bea7cb0.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 피디에프 서울 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "name_ko": "고사리 익스프레스",
+      "address": "서울 중구 퇴계로85길 12-10",
+      "category": "Brand",
+      "description_ko": "고사리 익스프레스는 채식과 노포를 결합해 반주(飯酒)하는 누들샵이다. 다양한 채소를 맛있고 유쾌하게 먹을 수 있는 비건 레스토랑으로 온라인 유통과 해외 수출 등 다양한 F&B 분야로 비즈니스를 확장하고 있다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EA%B3%A0%EC%82%AC%EB%A6%AC%20%EC%9D%B5%EC%8A%A4%ED%94%84%EB%A0%88%EC%8A%A4,37.56626735,127.0200081",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.56626735&lng=127.0200081&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EA%B3%A0%EC%82%AC%EB%A6%AC%20%EC%9D%B5%EC%8A%A4%ED%94%84%EB%A0%88%EC%8A%A4&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/eb2d9b58-6820-4d54-a395-bee0595ea389.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Feb2d9b58-6820-4d54-a395-bee0595ea389.png&w=1080&q=75",
+          "path": "data/spot-images/f7d800a24e50af7d.png",
+          "alt": "2026 SEOUL DESIGN SPOT : 고사리 익스프레스 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/f7b1b879-97fa-48a0-bb6e-cabefe6d0fe7.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Ff7b1b879-97fa-48a0-bb6e-cabefe6d0fe7.png&w=1080&q=75",
+          "path": "data/spot-images/424f83a6a5796c00.png",
+          "alt": "2026 SEOUL DESIGN SPOT : 고사리 익스프레스 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/3746dec1-307f-431f-b996-fa7e0b4ae255.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F3746dec1-307f-431f-b996-fa7e0b4ae255.png&w=1080&q=75",
+          "path": "data/spot-images/9691991da7527861.png",
+          "alt": "2026 SEOUL DESIGN SPOT : 고사리 익스프레스 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "name_ko": "인왕산 대충유원지",
+      "address": "서울 종로구 필운대로 46",
+      "category": "Local",
+      "description_ko": "인왕산 대충유원지는 맛있는 커피를 만들어 마시는 순수한 즐거움을 이야기하는 커피숍이다. 어렵고 복잡하지만 끝내주게 맛있는 커피가 아니라, 완벽하진 않아도 쉽고 단순하여 과정이 즐거운 커피를 추구한다. 맛있는 커피가 화려한 머신과 비싼 원두를 통해서만 얻을 수 있다고 믿지 않으며, 사람들이 편안하게 들어와 앉아 있을 수 있는 익숙하고 기분 좋은 공간에서 따뜻하게 커피를 내어준다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%9D%B8%EC%99%95%EC%82%B0%20%EB%8C%80%EC%B6%A9%EC%9C%A0%EC%9B%90%EC%A7%80,37.58009295,126.96882179",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.58009295&lng=126.96882179&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%9D%B8%EC%99%95%EC%82%B0%20%EB%8C%80%EC%B6%A9%EC%9C%A0%EC%9B%90%EC%A7%80&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/c1f32f39-a0e4-46ad-9277-dc17e1014a06.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fc1f32f39-a0e4-46ad-9277-dc17e1014a06.jpg&w=1080&q=75",
+          "path": "data/spot-images/f15dd08c0155783a.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 인왕산 대충유원지 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/d1ccd82e-10b6-4d5c-9b4d-36b42bea76e2.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fd1ccd82e-10b6-4d5c-9b4d-36b42bea76e2.jpg&w=1080&q=75",
+          "path": "data/spot-images/90886f0af2df36b6.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 인왕산 대충유원지 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/7ff706ae-3366-40ac-9336-e30a00dcaf95.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F7ff706ae-3366-40ac-9336-e30a00dcaf95.jpg&w=1080&q=75",
+          "path": "data/spot-images/75d24a9f93299cda.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 인왕산 대충유원지 - 이미지 3"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/bd0e89d3-a3c2-4cbf-b77d-703774be846f.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fbd0e89d3-a3c2-4cbf-b77d-703774be846f.jpg&w=1080&q=75",
+          "path": null,
+          "alt": "2026 SEOUL DESIGN SPOT : 인왕산 대충유원지 - 이미지 4"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "name_ko": "공상온도",
+      "address": "서울 마포구 동교로23길 40",
+      "category": "Experience",
+      "description_ko": "공상온도는 카페를 기반으로 한 대안공간이며, 펍, 갤러리, 공연장, 독립출판서점, 아트마켓의 성격을 가진 복합문화공간이다. 다양한 문화와 예술을 커피 한잔의 여유와 함께 누릴 수 있으며 보통의 화이트큐브 갤러리에서 흔히 볼 수 없었던 실험적이고 다양한 디스플레이와 전시 방법을 환영한다. 다양한 공연과 활동, 창작자 모임을 지지하며, 신진아티스트와 대중 사이에 벽을 낮춰 조금 더 자유롭게 작품을 선보일 수 있는 공간이다. 공상온도에서 내 예술의 온도를 확인해 볼 수 있다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EA%B3%B5%EC%83%81%EC%98%A8%EB%8F%84,37.55765739,126.91980922",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.55765739&lng=126.91980922&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EA%B3%B5%EC%83%81%EC%98%A8%EB%8F%84&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/3f2522ad-3e96-4a19-bad2-a13f14faa442.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F3f2522ad-3e96-4a19-bad2-a13f14faa442.jpg&w=1080&q=75",
+          "path": "data/spot-images/b6ced20409bddc22.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 공상온도 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/012e4e45-a34b-41a6-9ae0-f6d7277015ba.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F012e4e45-a34b-41a6-9ae0-f6d7277015ba.jpg&w=1080&q=75",
+          "path": "data/spot-images/aed20da46f8d70da.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 공상온도 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/95075811-9234-4c4e-b725-e965d51115c6.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F95075811-9234-4c4e-b725-e965d51115c6.jpg&w=1080&q=75",
+          "path": "data/spot-images/eec709d8f03a1ab1.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 공상온도 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "name_ko": "1.5도씨",
+      "address": "서울 관악구 조원로20길 29",
+      "category": "Local",
+      "description_ko": "1.5도씨는 제로웨이스트를 특별한 실천이 아닌 일상 속 라이프스타일로 제안하는 지역 기반 환경 플랫폼이다.\n감각적인 공간에서 제로웨이스트 생활용품을 만나고, 리필스테이션을 통해 플라스틱 사용을 줄이며, 업사이클링과 환경교육 체험을 통해 지속가능한 삶의 방식을 경험할 수 있다.\n제품의 기능뿐 아니라 디자인과 쓰임, 오래 사용하는 가치에 주목하며, 버려지는 자원에 새로운 가능성을 더하는 다양한 활동을 이어가고 있다.\n1.5도씨는 환경과 디자인, 생활문화가 만나는 공간으로서 지속가능한 소비를 제안하고 지역사회와 함께 더 나은 내일을 만들어간다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%201.5%EB%8F%84%EC%94%A8,37.48378249,126.9135809",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.48378249&lng=126.9135809&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%201.5%EB%8F%84%EC%94%A8&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/9b144492-a1f4-46d9-a6f9-a1a263133339.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F9b144492-a1f4-46d9-a6f9-a1a263133339.jpg&w=1080&q=75",
+          "path": "data/spot-images/4d902b33a6e1acfb.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 1.5도씨 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/b60e7a46-ef2f-4ce7-97b5-757587d50f52.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fb60e7a46-ef2f-4ce7-97b5-757587d50f52.jpg&w=1080&q=75",
+          "path": "data/spot-images/892214a8747db46c.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 1.5도씨 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/185d8b69-9fa4-4e07-80b5-797338f8e960.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F185d8b69-9fa4-4e07-80b5-797338f8e960.jpg&w=1080&q=75",
+          "path": "data/spot-images/7699342b26c6a5b0.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 1.5도씨 - 이미지 3"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/a22a2246-5e9d-4406-ab57-10dfa63e8c06.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fa22a2246-5e9d-4406-ab57-10dfa63e8c06.jpg&w=1080&q=75",
+          "path": null,
+          "alt": "2026 SEOUL DESIGN SPOT : 1.5도씨 - 이미지 4"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "name_ko": "뜨리오 스토어",
+      "address": "서울 마포구 망원로11길 44",
+      "category": "Product",
+      "description_ko": "서울 망원동에 위치한 뜨리오스토어는 제품디자이너와 뜨개 작가가 함께하는 디자인 브랜드 '뜨리오스튜디오'에서 운영하는 독립 디자인 편집샵이다.\n바다에서 영감을 받아 제작한 뜨리오스튜디오의 제품을 비롯해, 한국을 기반으로 활동하는 독립 작가와 디자이너, 소규모 브랜드의 다양한 작품과 제품을 선보인다. 서로 다른 소재와 제작 방식, 고유한 시선을 지닌 여성 창작자들의 작업이 한 공간에 모여 디자인과 공예의 경계를 자유롭게 넘나든다.\n일상 속 작은 제품부터 실험적인 조형 작업까지, 다양한 창작의 방식이 교차하며 새로운 형태와 가능성을 발견할 수 있는 공간이다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EB%9C%A8%EB%A6%AC%EC%98%A4%20%EC%8A%A4%ED%86%A0%EC%96%B4,37.55959842,126.90613222",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.55959842&lng=126.90613222&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EB%9C%A8%EB%A6%AC%EC%98%A4%20%EC%8A%A4%ED%86%A0%EC%96%B4&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/533025ff-b723-44f2-aa7a-c3be9acd09ed.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F533025ff-b723-44f2-aa7a-c3be9acd09ed.png&w=1080&q=75",
+          "path": "data/spot-images/a10848ebcffd5010.png",
+          "alt": "2026 SEOUL DESIGN SPOT : 뜨리오 스토어 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/0b1e81af-a9a2-4539-9be5-d213bf0ef8e1.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F0b1e81af-a9a2-4539-9be5-d213bf0ef8e1.png&w=1080&q=75",
+          "path": "data/spot-images/7640ad9aea4b3e4d.png",
+          "alt": "2026 SEOUL DESIGN SPOT : 뜨리오 스토어 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/153ed0f6-62b4-4668-975a-b6e3e1b81d2d.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F153ed0f6-62b4-4668-975a-b6e3e1b81d2d.png&w=1080&q=75",
+          "path": "data/spot-images/8123c33f0b4eeb87.png",
+          "alt": "2026 SEOUL DESIGN SPOT : 뜨리오 스토어 - 이미지 3"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/f3e814c4-5b0b-43ec-9984-f290a218bd37.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Ff3e814c4-5b0b-43ec-9984-f290a218bd37.png&w=1080&q=75",
+          "path": null,
+          "alt": "2026 SEOUL DESIGN SPOT : 뜨리오 스토어 - 이미지 4"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "name_ko": "피노크",
+      "address": "서울 성동구 서울숲9길 5",
+      "category": "Product",
+      "description_ko": "피노크는 2020년, 국내외 아티스트들과 그들의 흥미로운 작업을 소개하기 위해 설립된 플랫폼이다. 'Look Fine Work Fine'이라는 슬로건 아래 특정 소재나 장르에 구애받지 않고 개성있는 작업들을 선보이기 위해 노력하고 있다. 피노크는 이를 통해 각자의 삶이 더욱더 다채롭고 멋져질 것이라 믿고 있다. 세계 각국에서 활동하는 아티스트와 디자이너의 작품들을 소개한다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%ED%94%BC%EB%85%B8%ED%81%AC,37.54841603,127.04357093",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.54841603&lng=127.04357093&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%ED%94%BC%EB%85%B8%ED%81%AC&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/43a12e88-9fa2-46d7-abb2-6cd37cd6e08c.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F43a12e88-9fa2-46d7-abb2-6cd37cd6e08c.jpg&w=1080&q=75",
+          "path": "data/spot-images/9b629dc26a7e4b54.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 피노크 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/008c1daf-d79e-40ea-871e-49749fc39e36.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F008c1daf-d79e-40ea-871e-49749fc39e36.jpg&w=1080&q=75",
+          "path": "data/spot-images/37ecb56553c4b1ad.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 피노크 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/2cdd835e-7a7a-4b84-9ee8-ef7c12cd49ee.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F2cdd835e-7a7a-4b84-9ee8-ef7c12cd49ee.jpg&w=1080&q=75",
+          "path": "data/spot-images/fcb11e2e301334cb.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 피노크 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "name_ko": "파츠파츠",
+      "address": "서울 종로구 자하문로40가길 6",
+      "category": "Brand",
+      "description_ko": "PARTsPARTs는 패션 디자인의 경계를 넘어, 다양한 예술 형태와 의미 있는 대화를 이어가고자 한다. ‘ART’를 패션의 일부가 아닌, 패션의 본질로 만들어가고자 한다.\nPARTsPARTs의 중심에는 디자이너 임선옥이 있다. 그는 진부함과 낭비에서 벗어난 새로운 옷을 만들기 위해 끊임없이 실험해온 비전 있는 창작자다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%ED%8C%8C%EC%B8%A0%ED%8C%8C%EC%B8%A0,37.5950575,126.96393338",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.5950575&lng=126.96393338&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%ED%8C%8C%EC%B8%A0%ED%8C%8C%EC%B8%A0&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/13566cae-34ca-48b5-b258-2dc61546a743.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F13566cae-34ca-48b5-b258-2dc61546a743.jpg&w=1080&q=75",
+          "path": "data/spot-images/b604f51dc6216524.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 파츠파츠 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/d7c7ba6d-bbc8-4abd-b81d-128f31cc6955.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fd7c7ba6d-bbc8-4abd-b81d-128f31cc6955.png&w=1080&q=75",
+          "path": "data/spot-images/4bb1dda1e8cb8af7.png",
+          "alt": "2026 SEOUL DESIGN SPOT : 파츠파츠 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/b2b29e0f-161e-4514-8ed7-088e46445b0c.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fb2b29e0f-161e-4514-8ed7-088e46445b0c.png&w=1080&q=75",
+          "path": "data/spot-images/a62b4b7e2472aecd.png",
+          "alt": "2026 SEOUL DESIGN SPOT : 파츠파츠 - 이미지 3"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/bfaaf602-6a2a-429f-b28d-fb89c7b10370.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fbfaaf602-6a2a-429f-b28d-fb89c7b10370.png&w=1080&q=75",
+          "path": null,
+          "alt": "2026 SEOUL DESIGN SPOT : 파츠파츠 - 이미지 4"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/fdf0796a-76e8-494c-a7e1-12d59ac8fd77.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Ffdf0796a-76e8-494c-a7e1-12d59ac8fd77.png&w=1080&q=75",
+          "path": null,
+          "alt": "2026 SEOUL DESIGN SPOT : 파츠파츠 - 이미지 5"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/b7f0c6b8-4d7c-46b8-bd19-68f178689d66.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fb7f0c6b8-4d7c-46b8-bd19-68f178689d66.png&w=1080&q=75",
+          "path": null,
+          "alt": "2026 SEOUL DESIGN SPOT : 파츠파츠 - 이미지 6"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "name_ko": "키노룸",
+      "address": "서울 마포구 동교로51길 87",
+      "category": "Experience",
+      "description_ko": "연남동 골목에 숨어 있는 작은 영화관, ‘키노룸(Kinoroom)’. 연인이나 친구, 혹은 혼자서도 편하게 즐길 수 있는 프라이빗 시네마 공간이다. 8K 빔프로젝터와 120인치 CLR 스크린, 돌비 5.1 채널 사운드 시스템을 갖춰 몰입감 있는 관람 환경을 구현했다. (단, 돌비 사운드는 해당 기능을 지원하는 영상에서만 재생 가능하다.)",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%ED%82%A4%EB%85%B8%EB%A3%B8,37.56602749,126.92227004",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.56602749&lng=126.92227004&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%ED%82%A4%EB%85%B8%EB%A3%B8&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/fa1a0112-119d-4d5c-8192-c5df2be14ff3.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Ffa1a0112-119d-4d5c-8192-c5df2be14ff3.jpg&w=1080&q=75",
+          "path": "data/spot-images/855724b6a4c23290.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 키노룸 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/d5ebb3e4-842d-426e-9b53-95991e5be288.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fd5ebb3e4-842d-426e-9b53-95991e5be288.jpg&w=1080&q=75",
+          "path": "data/spot-images/9e6546269fe1f567.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 키노룸 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/e3757e14-e3b5-4e8e-aa92-f529f451255e.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fe3757e14-e3b5-4e8e-aa92-f529f451255e.jpg&w=1080&q=75",
+          "path": "data/spot-images/d444dd455bb48dd8.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 키노룸 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "name_ko": "쿠나장롱",
+      "address": "서울 성동구 성수일로4길 52",
+      "category": "Product",
+      "description_ko": "쿠나장롱은 시간의 가치가 더해진 콘텐츠를 모으고 소개하는 아트포스터샵이다. 해외 유수 갤러리의 섬세한 검수 아래 철저하게 재현한 세계적인 아티스트의 작품 및 전시 포스터를 소개한다. 더불어 쿠나장롱이 직접 디자인하는 자체 포스터 브랜드 ‘수플 souffle’를 출시하며 작지만 소소한 재치와 즐거움, 영감을 줄 수 있는 순간의 영원을 포착하고 있다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%BF%A0%EB%82%98%EC%9E%A5%EB%A1%B1,37.54249202,127.05430589",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.54249202&lng=127.05430589&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%BF%A0%EB%82%98%EC%9E%A5%EB%A1%B1&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/85311849-777a-4372-88f6-4abed059d535.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F85311849-777a-4372-88f6-4abed059d535.jpg&w=1080&q=75",
+          "path": "data/spot-images/8b1bf628013d7414.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 쿠나장롱 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/a960ab9e-f73b-4f29-8b82-11ef98cb1e82.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fa960ab9e-f73b-4f29-8b82-11ef98cb1e82.jpg&w=1080&q=75",
+          "path": "data/spot-images/6ee7c6dd076a9153.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 쿠나장롱 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/1e13eebf-3102-4784-80b5-a49875cefe1c.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F1e13eebf-3102-4784-80b5-a49875cefe1c.jpg&w=1080&q=75",
+          "path": "data/spot-images/f6d839a31eca5d48.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 쿠나장롱 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "name_ko": "카인드오브썸머",
+      "address": "서울 중구 마른내로 40",
+      "category": "Brand",
+      "description_ko": "카인드오브썸머는 사진가 황선하가 운영하는 브랜드 쇼룸이자 셀렉트숍이다. 을지로3가의 작은 공간에서 직접 만든 사진책과 사진을 바탕으로 한 문구·생활 소품, 국내외 아트북페어에서 만난 창작자들의 작업을 함께 소개한다. 책장을 넘기고 물건을 살펴보며 각 작업에 담긴 이야기를 만날 수 있다. 작가와 브랜드의 팝업, 직접 책을 만드는 워크숍도 열린다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%B9%B4%EC%9D%B8%EB%93%9C%EC%98%A4%EB%B8%8C%EC%8D%B8%EB%A8%B8,37.56426075,126.99233126",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.56426075&lng=126.99233126&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%B9%B4%EC%9D%B8%EB%93%9C%EC%98%A4%EB%B8%8C%EC%8D%B8%EB%A8%B8&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/1c64595f-39ca-4b88-97fb-255dbd866d5f.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F1c64595f-39ca-4b88-97fb-255dbd866d5f.jpg&w=1080&q=75",
+          "path": "data/spot-images/d26e59e1fc35fd60.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 카인드오브썸머 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/952cc97b-62a3-4b51-81db-e172c59687ab.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F952cc97b-62a3-4b51-81db-e172c59687ab.jpg&w=1080&q=75",
+          "path": "data/spot-images/3af08e60f03d82d1.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 카인드오브썸머 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/ef10c4b2-438e-45f4-b594-10feadfd41d1.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fef10c4b2-438e-45f4-b594-10feadfd41d1.jpg&w=1080&q=75",
+          "path": "data/spot-images/c19823fd1edd3ab0.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 카인드오브썸머 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "name_ko": "책방연희",
+      "address": "서울 마포구 와우산로35길 3",
+      "category": "Experience",
+      "description_ko": "책방연희는 작가이자 도시연구자가 운영하는 독립서점으로, 책과 문학적 경험을 파는 책방이다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%B1%85%EB%B0%A9%EC%97%B0%ED%9D%AC,37.55543547,126.93021868",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.55543547&lng=126.93021868&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%B1%85%EB%B0%A9%EC%97%B0%ED%9D%AC&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/9605eb47-5ba4-4b9e-a887-d7f07a15e00e.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F9605eb47-5ba4-4b9e-a887-d7f07a15e00e.jpg&w=1080&q=75",
+          "path": "data/spot-images/90da10e8d7143ed4.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 책방연희 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/1c58f231-97d1-4f49-9080-017802259d65.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F1c58f231-97d1-4f49-9080-017802259d65.jpg&w=1080&q=75",
+          "path": "data/spot-images/bcbf42d8c1874394.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 책방연희 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/90de85eb-5cf7-4f69-8448-0c1bf7d19104.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F90de85eb-5cf7-4f69-8448-0c1bf7d19104.jpg&w=1080&q=75",
+          "path": "data/spot-images/adc905d6af9951f9.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 책방연희 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "name_ko": "책방밀물",
+      "address": "서울 마포구 성미산로15길 37",
+      "category": "Experience",
+      "description_ko": "책방밀물은 마포구 성미산로에 자리한 책방이다. 모든 것이 충만해지는 만조처럼, 이곳에서만큼은 누구나 충만하기를, 저마다의 물때를 만나기를 바라는 마음을 담았다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%B1%85%EB%B0%A9%EB%B0%80%EB%AC%BC,37.56291146,126.91720329",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.56291146&lng=126.91720329&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%B1%85%EB%B0%A9%EB%B0%80%EB%AC%BC&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/492bf3ed-5280-4d99-9d13-8eb8272019a7.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F492bf3ed-5280-4d99-9d13-8eb8272019a7.png&w=1080&q=75",
+          "path": "data/spot-images/1acdb3c65af19ecc.png",
+          "alt": "2026 SEOUL DESIGN SPOT : 책방밀물 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/573c3b1b-a3f5-4a53-b7a2-20fc096f0ff7.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F573c3b1b-a3f5-4a53-b7a2-20fc096f0ff7.jpg&w=1080&q=75",
+          "path": "data/spot-images/a85bba25011f6a58.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 책방밀물 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/65ce0650-48ca-4c68-8862-d9c25bda0e3e.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F65ce0650-48ca-4c68-8862-d9c25bda0e3e.jpg&w=1080&q=75",
+          "path": "data/spot-images/5ec99433158be810.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 책방밀물 - 이미지 3"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/867209bb-8716-4757-8bd9-c272aef47fc5.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F867209bb-8716-4757-8bd9-c272aef47fc5.jpg&w=1080&q=75",
+          "path": null,
+          "alt": "2026 SEOUL DESIGN SPOT : 책방밀물 - 이미지 4"
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "name_ko": "조각모음",
+      "address": "서울 중구 을지로 114-6",
+      "category": "Product",
+      "description_ko": "조각모음은 과거와 현재를 담은 을지로의 아늑한 공간으로, 취향과 취미의 조각을 모아 작은 이야기를 전하는 소품 숍이다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%A1%B0%EA%B0%81%EB%AA%A8%EC%9D%8C,37.56583385,126.99060904",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.56583385&lng=126.99060904&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%A1%B0%EA%B0%81%EB%AA%A8%EC%9D%8C&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/1abf285a-b13f-43a1-87c5-6380affbf89f.gif",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F1abf285a-b13f-43a1-87c5-6380affbf89f.gif&w=1080&q=75",
+          "path": "data/spot-images/56c67a574936085a.gif",
+          "alt": "2026 SEOUL DESIGN SPOT : 조각모음 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/ed7433e5-e36f-4556-bebc-7b77222f0c86.gif",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fed7433e5-e36f-4556-bebc-7b77222f0c86.gif&w=1080&q=75",
+          "path": "data/spot-images/67174b20797294a9.gif",
+          "alt": "2026 SEOUL DESIGN SPOT : 조각모음 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/03e00a67-4b93-4232-a286-b78ba153a055.gif",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F03e00a67-4b93-4232-a286-b78ba153a055.gif&w=1080&q=75",
+          "path": "data/spot-images/bed0105cd9f35301.gif",
+          "alt": "2026 SEOUL DESIGN SPOT : 조각모음 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "name_ko": "윤현상재 머티리얼 라이브러리",
+      "address": "서울 강남구 학동로26길 14",
+      "category": "Brand",
+      "description_ko": "삶의 의·식·주 속에는 다양한 재료가 존재한다.\n윤현상재는 세상의 수많은 재료를 영감의 원천으로 바라보며 2023년 Material Library를 열었다. \"It's all about materials\"라는 윤현상재의 슬로건처럼, 물성 탐구는 현대 건축을 발전시키는 근간이자 다양한 예술 분야 작가들에게 영감의 원천이다.\n라이브러리는 '재료의 가능성을 확장하는 실험실'로서 본사의 타일 쇼룸, 전시 공간과 유기적으로 연결되어, 재료와 물성의 경계를 넘어 창작의 새로운 가능성을 탐구하는 플랫폼으로 운영되고 있다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%9C%A4%ED%98%84%EC%83%81%EC%9E%AC%20%EB%A8%B8%ED%8B%B0%EB%A6%AC%EC%96%BC%20%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC,37.51248278,127.02947527",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.51248278&lng=127.02947527&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%9C%A4%ED%98%84%EC%83%81%EC%9E%AC%20%EB%A8%B8%ED%8B%B0%EB%A6%AC%EC%96%BC%20%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/8244ea26-44e5-4d33-b61a-06a131537ac3.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F8244ea26-44e5-4d33-b61a-06a131537ac3.jpg&w=1080&q=75",
+          "path": "data/spot-images/ff59479b0bf3c636.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 윤현상재 머티리얼 라이브러리 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/2c8011cc-496b-48c8-a797-53a7cd40cc7d.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F2c8011cc-496b-48c8-a797-53a7cd40cc7d.jpg&w=1080&q=75",
+          "path": "data/spot-images/16e7842d04377b6b.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 윤현상재 머티리얼 라이브러리 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/09bdfccb-0987-47fd-85cb-807ed439f480.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F09bdfccb-0987-47fd-85cb-807ed439f480.jpg&w=1080&q=75",
+          "path": "data/spot-images/af8da6b9e08a7c90.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 윤현상재 머티리얼 라이브러리 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "name_ko": "우리술당당",
+      "address": "서울 성동구 왕십리로5길 9-20",
+      "category": "Local",
+      "description_ko": "우리술당당은 서울시 성동구 서울숲에 자리잡은 전통주복합문화공간으로 “우리술로 당당해지자” 를 모토로 한다.\n상시 오픈되는 우리술 전문 보틀샵 우리술당당에서는 “당대표” 라는 이름으로 활동하는 대표이사 김치승이 선정한 20여종에 달하는 시음주를 매주 테마에 맞춰 시음시켜드리고 있으며, 오직 한국의 전통주로만 선정된 300여종의 제품을 판매하고 있다. 동일한 장소에 자리잡은 전통주 전문 교육기관 더술에듀는 전)전통주갤러리 관장을 역임하시고 “한잔술 한국의 맛” 저서를 출간하신 이현주 전 관장님이 운영하시는 공간으로 한국전통주에 대한 깊이있고 실용적인 교육서비스를 제공하고 있다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%9A%B0%EB%A6%AC%EC%88%A0%EB%8B%B9%EB%8B%B9,37.54647168,127.04404224",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.54647168&lng=127.04404224&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%9A%B0%EB%A6%AC%EC%88%A0%EB%8B%B9%EB%8B%B9&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/7382b8aa-5fe8-43c2-9b25-4e48542ea82f.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F7382b8aa-5fe8-43c2-9b25-4e48542ea82f.jpg&w=1080&q=75",
+          "path": "data/spot-images/1023e96cc9f00ce8.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 우리술당당 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/6c35ced6-03c4-497a-9009-766f2c0321f2.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F6c35ced6-03c4-497a-9009-766f2c0321f2.jpg&w=1080&q=75",
+          "path": "data/spot-images/de3af82b2975fb13.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 우리술당당 - 이미지 2"
+        }
+      ]
+    },
+    {
+      "number": 26,
+      "name_ko": "엔지니어링클럽",
+      "address": "서울 용산구 한강대로62다길 11",
+      "category": "Space",
+      "description_ko": "엔지니어링 클럽은 삼각지 역 근처 인적 드문 골목길 안에 위치한 커피하우스다. 열정적이고 자신감 넘치는 바리스타들이 손님들을 맞이하고 커피와 디저트를 내어준다. \n스튜디오히치의 박희찬 소장이 기획하고 만든 엔지니어링 클럽은 건축을 기반으로 다양한 프로젝트를 전개해 온 그의 철학과 경험이 자연스레 표출되는 공간이다. 그는 사물이 만들어지는 원리와 이를 손으로 구현하는 섬세하고 치밀한 장인 정신, 그리고 그에 따른 물리적 실체에 관심이 많다. 사물주의를 예찬하는 그의 태도는 완벽한 커피를 위해 세밀하고 엄격하게 원두를 셀렉션하고 커피를 내리는 엔지니어링 클럽으로 이어져 독특한 공간의 오라를 선사한다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81%ED%81%B4%EB%9F%BD,37.53320472,126.97421342",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.53320472&lng=126.97421342&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81%ED%81%B4%EB%9F%BD&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/3e3cad95-1ed1-4430-b1ab-51783b809ea6.jpeg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F3e3cad95-1ed1-4430-b1ab-51783b809ea6.jpeg&w=1080&q=75",
+          "path": "data/spot-images/f1f8f7b65d872952.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 엔지니어링클럽 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/874e846b-a96e-4333-8e61-06abe421a74a.jpeg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F874e846b-a96e-4333-8e61-06abe421a74a.jpeg&w=1080&q=75",
+          "path": "data/spot-images/6ccca5f61ef16df8.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 엔지니어링클럽 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/0cba0352-4785-41a1-b82b-86f4a93295d6.jpeg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F0cba0352-4785-41a1-b82b-86f4a93295d6.jpeg&w=1080&q=75",
+          "path": "data/spot-images/309c4d16e315a5c3.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 엔지니어링클럽 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "name_ko": "에이비피라운지",
+      "address": "서울 중구 퇴계로87길 53",
+      "category": "Space",
+      "description_ko": "ABP. LOUNGE는 ABP. 신당의 1층에 자리한 라운지로, 카페와 바의 경계를 유연하게 오가는 공간이다.\n투숙객을 위한 체크인 전후의 머무름은 물론, 외부 방문객에게도 열려 있는 이곳은 부속시설이라기보다 ABP의 생활방식을 보다 직접적으로 보여주는 하나의 거실 공간처럼 느껴지도록 기획했다.\n공간은 커피, 칵테일, 위스키, 와인, 그리고 간단한 플레이트 메뉴를 중심으로 운영된다. 아침에는 비교적 느슨한 카페로, 저녁에는 가볍게 머물 수 있는 바의 성격으로 전환되며, 시간에 따라 다른 밀도의 경험을 받아들이도록 구성했다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%97%90%EC%9D%B4%EB%B9%84%ED%94%BC%EB%9D%BC%EC%9A%B4%EC%A7%80,37.56789152,127.02084094",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.56789152&lng=127.02084094&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%97%90%EC%9D%B4%EB%B9%84%ED%94%BC%EB%9D%BC%EC%9A%B4%EC%A7%80&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/bed4bf79-5074-4e2f-9366-9c2d219c7364.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fbed4bf79-5074-4e2f-9366-9c2d219c7364.jpg&w=1080&q=75",
+          "path": "data/spot-images/23e3c84d63822125.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 에이비피라운지 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/033c94b6-3efd-4a26-b1c6-64eec621e99a.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F033c94b6-3efd-4a26-b1c6-64eec621e99a.jpg&w=1080&q=75",
+          "path": "data/spot-images/00b7c1999112a019.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 에이비피라운지 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/eb720249-9c4d-46a5-a25b-3a444ddc3a1e.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Feb720249-9c4d-46a5-a25b-3a444ddc3a1e.jpg&w=1080&q=75",
+          "path": "data/spot-images/a155dcba47a6a01e.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 에이비피라운지 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 28,
+      "name_ko": "어피스어피스",
+      "address": "서울 종로구 필운대로 48",
+      "category": "Experience",
+      "description_ko": "서울 서촌의 다락방 같은 전시 공간, 어피스어피스(a piece a peace)는 ‘평온함으로 이어지는 예술 한 조각’을 슬로건으로 2021년 문을 열었다. 작은 통창 너머로 인왕산과 한옥 지붕, 벚나무가 내려다 보이는 이곳은 작가의 작업실처럼 가까이에서 창작의 과정을 마주하고, 관람객이 조용히 머물며 사유할 수 있는 작고 깊은 예술 공간이다. 전시, 워크숍, 공연 등 다양한 프로그램을 통해 예술이 일상 속으로 스며드는 평온한 경험을 만들어간다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%96%B4%ED%94%BC%EC%8A%A4%EC%96%B4%ED%94%BC%EC%8A%A4,37.58030395,126.96876679",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.58030395&lng=126.96876679&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%96%B4%ED%94%BC%EC%8A%A4%EC%96%B4%ED%94%BC%EC%8A%A4&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/05e3e43a-df3f-4cb5-8a9e-c352caa5c896.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F05e3e43a-df3f-4cb5-8a9e-c352caa5c896.png&w=1080&q=75",
+          "path": "data/spot-images/bf92739912d630e8.png",
+          "alt": "2026 SEOUL DESIGN SPOT : 어피스어피스 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/852679b8-3f31-4c35-b6cf-b563d9ca1068.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F852679b8-3f31-4c35-b6cf-b563d9ca1068.png&w=1080&q=75",
+          "path": "data/spot-images/244c275979a9fd45.png",
+          "alt": "2026 SEOUL DESIGN SPOT : 어피스어피스 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/0d1d8421-f72e-419b-aaa0-2e6a5a7174e8.png",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F0d1d8421-f72e-419b-aaa0-2e6a5a7174e8.png&w=1080&q=75",
+          "path": "data/spot-images/50e7669498b9ca24.png",
+          "alt": "2026 SEOUL DESIGN SPOT : 어피스어피스 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "name_ko": "아워플래닛",
+      "address": "서울 종로구 옥인길 71",
+      "category": "Experience",
+      "description_ko": "아워플래닛은 지속가능한 식문화를 연구하고 제안하는 지속가능미식연구소다. 자연과 사람, 생산자와 소비자, 지역과 도시를 음식으로 잇는 일을 통해 지속가능한 삶의 방식을 탐구하고, 이를 일상 속 미식으로 풀어낸다.\n팝업 다이닝, 푸드 클래스, 식재료 워크숍, 캠페인 등 다양한 활동을 통해 지속가능한 미식의 가치를 전하고 있다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%95%84%EC%9B%8C%ED%94%8C%EB%9E%98%EB%8B%9B,37.58174247,126.96492",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.58174247&lng=126.96492&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%95%84%EC%9B%8C%ED%94%8C%EB%9E%98%EB%8B%9B&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/d2b37b12-14f6-4bf3-9ade-6c84af4fb4f5.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fd2b37b12-14f6-4bf3-9ade-6c84af4fb4f5.jpg&w=1080&q=75",
+          "path": "data/spot-images/a1a10195cf49144f.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 아워플래닛 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/ef4916e2-9f89-4a02-bdfa-8daf63f7e6d3.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fef4916e2-9f89-4a02-bdfa-8daf63f7e6d3.jpg&w=1080&q=75",
+          "path": "data/spot-images/ec072a644db48cb0.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 아워플래닛 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/0c5b9ca0-a4b7-4515-879e-04e6868ccf4d.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F0c5b9ca0-a4b7-4515-879e-04e6868ccf4d.jpg&w=1080&q=75",
+          "path": "data/spot-images/c6724578def93f34.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 아워플래닛 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "name_ko": "스페이스 톤",
+      "address": "서울 마포구 토정로 43-2",
+      "category": "Space",
+      "description_ko": "갤러리 스페이스톤(Space Tone)은 2025년 9월에 개관한 후 조각가와 공예가들의 작품을 중심으로 전시해 왔으며, 2026 프리즈 서울과 제15회 서울국제조각페스타에 참여했다.\n공간은 서울미술관과 갤러리 박영을 설계한 건축가 김영조가 빛과 재료, 공간의 비례를 정교하게 다듬어 작품과 공간이 일체를 이루는 구조로 완성되었다. 자연광의 유입, 벽과 바닥의 질감, 조명의 미세한 각도와 명암의 리듬이 유기적 관계 속에서 사물의 형태와 깊이를 극대화하는 것이 특징이다.\n스페이스톤은 직선과 곡선이 어우러진 고유의 형상으로 작가의 작품을 고요히 드러내면서, 시간의 변화에 따라 미세한 표정 변화와 부드러운 울림을 자아내는 ‘가치의 공간’을 지향하고 있다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%20%ED%86%A4,37.54565457,126.91580133",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.54565457&lng=126.91580133&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%20%ED%86%A4&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/ad12b58f-17aa-4340-8867-399175d39f18.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fad12b58f-17aa-4340-8867-399175d39f18.jpg&w=1080&q=75",
+          "path": "data/spot-images/10f856f428a5f0ed.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 스페이스 톤 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/e6c81b50-00ed-4fc7-b4ae-09c9a84425bf.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fe6c81b50-00ed-4fc7-b4ae-09c9a84425bf.jpg&w=1080&q=75",
+          "path": "data/spot-images/8c09b19be7090841.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 스페이스 톤 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/1c089f08-d0d5-476a-889b-7d538d00429e.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F1c089f08-d0d5-476a-889b-7d538d00429e.jpg&w=1080&q=75",
+          "path": "data/spot-images/cffd85e5562c9078.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 스페이스 톤 - 이미지 3"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/55674c7d-c953-487d-86f7-4917f35f80dd.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F55674c7d-c953-487d-86f7-4917f35f80dd.jpg&w=1080&q=75",
+          "path": null,
+          "alt": "2026 SEOUL DESIGN SPOT : 스페이스 톤 - 이미지 4"
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "name_ko": "서울책보고",
+      "address": "서울 송파구 신천동 14",
+      "category": "Experience",
+      "description_ko": "서울책보고는 서점, 전시장, 북토크, 필사존, 편집숍, 카페가 어우러진 대형 공공서점이다. 일반서점과는 달리 모든 책이 있지는 않지만 알찬 추천 도서를 갖추고 있다. 지금 읽어야 할 책과 책 트렌드가 궁금하다면 들러볼 만한 책문화플랫폼이다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%84%9C%EC%9A%B8%EC%B1%85%EB%B3%B4%EA%B3%A0,37.52239197,127.10298177",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.52239197&lng=127.10298177&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%84%9C%EC%9A%B8%EC%B1%85%EB%B3%B4%EA%B3%A0&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/2effa778-8b6b-48bc-a209-8c579bff2d2c.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F2effa778-8b6b-48bc-a209-8c579bff2d2c.jpg&w=1080&q=75",
+          "path": "data/spot-images/03d733dfb93aa047.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 서울책보고 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/7b81c03b-c32c-4d49-bd75-d6c941fb53be.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F7b81c03b-c32c-4d49-bd75-d6c941fb53be.jpg&w=1080&q=75",
+          "path": "data/spot-images/755e7215dda2aa83.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 서울책보고 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/b97a424b-edcb-4c13-9768-a8002609727c.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fb97a424b-edcb-4c13-9768-a8002609727c.jpg&w=1080&q=75",
+          "path": "data/spot-images/266551d6f073936c.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 서울책보고 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "name_ko": "살롱데상",
+      "address": "서울 마포구 희우정로10길 32",
+      "category": "Experience",
+      "description_ko": "1894년 파리 독립 전시 ‘Salon des Cent’의 정신을 이은 살롱데상은 소규모로 깊이 있게 예술을 나누는 공간이다. 낭독·소규모 공연·작은 전시·워크숍 등 ‘조용히 몰입하는 경험’을 중심으로 운영한다. 살롱데상은 살롱이자 상점이다. 전시된 앤틱·빈티지 오브제는 모두 구매 가능하며, 큐레이션은 수시로 바뀐다. 조용히 감상하고, 마음이 동하면 집으로 데려갈 수 있다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%82%B4%EB%A1%B1%EB%8D%B0%EC%83%81,37.55324759,126.90583621",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.55324759&lng=126.90583621&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%82%B4%EB%A1%B1%EB%8D%B0%EC%83%81&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/ad3bfbb7-6ca3-4e09-b0e5-a8a992b10e57.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fad3bfbb7-6ca3-4e09-b0e5-a8a992b10e57.jpg&w=1080&q=75",
+          "path": "data/spot-images/6a31f4fc06359034.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 살롱데상 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/e051956e-bd1e-4112-8931-381246b941c8.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fe051956e-bd1e-4112-8931-381246b941c8.jpg&w=1080&q=75",
+          "path": "data/spot-images/2083294b5a6a57c9.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 살롱데상 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/8d985c0a-e1da-4de3-8cbd-d3cec856f054.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F8d985c0a-e1da-4de3-8cbd-d3cec856f054.jpg&w=1080&q=75",
+          "path": "data/spot-images/56d41f09ded1c706.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 살롱데상 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 33,
+      "name_ko": "사일로상점",
+      "address": "서울 마포구 희우정로10길 32",
+      "category": "Product",
+      "description_ko": "우리가 전하는 건 물건이 아닌 마음이다. 시간의 흔적이 깃든 물건과 이야기들, 그 기억을 이어줄 새로운 주인을 기다리는 조용한 공간, 사일로상점이다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%82%AC%EC%9D%BC%EB%A1%9C%EC%83%81%EC%A0%90,37.55324759,126.90583621",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.55324759&lng=126.90583621&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EC%82%AC%EC%9D%BC%EB%A1%9C%EC%83%81%EC%A0%90&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/2d7bb51a-111b-45d9-ae98-07207b26b7a4.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F2d7bb51a-111b-45d9-ae98-07207b26b7a4.jpg&w=1080&q=75",
+          "path": "data/spot-images/602c274dbfe2b3e1.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 사일로상점 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/a25f8730-b7e9-4d08-87d2-605235a31c9a.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fa25f8730-b7e9-4d08-87d2-605235a31c9a.jpg&w=1080&q=75",
+          "path": "data/spot-images/5d6c55d899831b7d.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 사일로상점 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/e448c7cf-44be-45e9-8c17-1342d4848392.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fe448c7cf-44be-45e9-8c17-1342d4848392.jpg&w=1080&q=75",
+          "path": "data/spot-images/aded60c87e34ddba.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 사일로상점 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "name_ko": "비주얼 콜렉트",
+      "address": "서울 성동구 연무장13길 3",
+      "category": "Brand",
+      "description_ko": "서울 성수동에 위치한 비주얼 콜렉트(Visual Collect)는 예술 서적과 예술 관련 출판물을 소개하는 독립 서점으로, 아티스트의 아카이브 책을 비롯해 순수미술, 음악, 패션, 건축 등 다양한 장르를 넘나드는 책들을 판매하고 큐레이션한다. 또한 예술을 중심으로 다양한 장르를 엮어 출판물을 제작하고, 이를 해외에 유통하며 글로벌 세일즈를 선도하고 있다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EB%B9%84%EC%A3%BC%EC%96%BC%20%EC%BD%9C%EB%A0%89%ED%8A%B8,37.54200034,127.05792813",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.54200034&lng=127.05792813&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EB%B9%84%EC%A3%BC%EC%96%BC%20%EC%BD%9C%EB%A0%89%ED%8A%B8&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/f0acdee4-2f10-418a-88da-55f860334257.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Ff0acdee4-2f10-418a-88da-55f860334257.jpg&w=1080&q=75",
+          "path": "data/spot-images/52ca0d82e0fcd1c8.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 비주얼 콜렉트 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/dbd1f550-e0d3-41ac-b3ea-7f392c71d36e.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fdbd1f550-e0d3-41ac-b3ea-7f392c71d36e.jpg&w=1080&q=75",
+          "path": "data/spot-images/57ae99907ae6343c.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 비주얼 콜렉트 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/7e96a4bf-ca55-4e4a-9a7d-268b5ab3874c.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F7e96a4bf-ca55-4e4a-9a7d-268b5ab3874c.jpg&w=1080&q=75",
+          "path": "data/spot-images/391f1b29de6b39cd.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 비주얼 콜렉트 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "name_ko": "보틀라운지(연희점)",
+      "address": "서울 서대문구 홍연길 26",
+      "category": "Local",
+      "description_ko": "보틀라운지는 보틀팩토리가 운영하는 ‘일회용품 없는 카페’이자, 제로웨이스트 문화를 실험하고 확산하는 지역 거점 공간이다. 테이크아웃 시에는 일회용 컵 대신 다회용컵을 대여하며, 카페 안에는 비건 그로서와 제로웨이스트 숍이 있어 일상 속에서 자연스럽게 지속가능한 소비를 경험할 수 있다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EB%B3%B4%ED%8B%80%EB%9D%BC%EC%9A%B4%EC%A7%80(%EC%97%B0%ED%9D%AC%EC%A0%90),37.57518282,126.92847448",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.57518282&lng=126.92847448&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EB%B3%B4%ED%8B%80%EB%9D%BC%EC%9A%B4%EC%A7%80(%EC%97%B0%ED%9D%AC%EC%A0%90)&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/e5b3bdfa-456a-464d-bb0d-037cc95ba05e.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fe5b3bdfa-456a-464d-bb0d-037cc95ba05e.jpg&w=1080&q=75",
+          "path": "data/spot-images/241e38600cde520c.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 보틀라운지(연희점) - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/ebadf2b8-5ae9-4890-9795-f6d6fc6d48e5.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Febadf2b8-5ae9-4890-9795-f6d6fc6d48e5.jpg&w=1080&q=75",
+          "path": "data/spot-images/973389faa1cdc61b.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 보틀라운지(연희점) - 이미지 2"
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "name_ko": "번역가의 서재",
+      "address": "서울 마포구 동교로17길 67",
+      "category": "Experience",
+      "description_ko": "서울 마포구에 있는 국내 유일의 번역서 전문 서점이다. 현역 번역가인 박선형 대표가 직접 읽고 선별한 좋은 번역서를 소개한다. 내 서재처럼 아늑한 공간에서 원서 읽기와 독서회, 낭독회, 음악 및 영화 감상 등의 다양한 모임을 즐길 수 있다. 책을 매개로 애서가들이 모여 취향을 공유하는 아지트 책방을 지향한다. 매달 작은 출판사와 함께 하나의 주제로 '이달의 전시'를 다채롭게 꾸미는 등 새로운 책을 발견하는 기쁨을 느낄 수 있는 공간으로 만들어 가고 있다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EB%B2%88%EC%97%AD%EA%B0%80%EC%9D%98%20%EC%84%9C%EC%9E%AC,37.55765179,126.91427726",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.55765179&lng=126.91427726&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EB%B2%88%EC%97%AD%EA%B0%80%EC%9D%98%20%EC%84%9C%EC%9E%AC&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/493a80b5-84b8-4e5b-805f-26cc7a4806c9.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F493a80b5-84b8-4e5b-805f-26cc7a4806c9.jpg&w=1080&q=75",
+          "path": "data/spot-images/aaadcc95e17db443.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 번역가의 서재 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/17d3a5cb-d85f-4ba6-bf12-3d01959e9b57.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F17d3a5cb-d85f-4ba6-bf12-3d01959e9b57.jpg&w=1080&q=75",
+          "path": "data/spot-images/f2fbb855d913f8aa.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 번역가의 서재 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/a4b41d4c-5cbe-47fa-88e1-8f8b8afc9000.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fa4b41d4c-5cbe-47fa-88e1-8f8b8afc9000.jpg&w=1080&q=75",
+          "path": "data/spot-images/ce28f691f20d478f.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 번역가의 서재 - 이미지 3"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/7240ce15-de63-4eaf-b33c-d6f80a3e327a.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F7240ce15-de63-4eaf-b33c-d6f80a3e327a.jpg&w=1080&q=75",
+          "path": null,
+          "alt": "2026 SEOUL DESIGN SPOT : 번역가의 서재 - 이미지 4"
+        }
+      ]
+    },
+    {
+      "number": 37,
+      "name_ko": "뱅크 홀리데이",
+      "address": "서울 마포구 성미산로32길 10",
+      "category": "Product",
+      "description_ko": "뱅크 홀리데이는 디자인 & 아트 오브제 갤러리로, 리미티드 에디션 아트 프린트, 예술 서적 및 아트 오브제, 빈티지 소품 등을 판매한다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EB%B1%85%ED%81%AC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4,37.56395064,126.924546",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.56395064&lng=126.924546&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EB%B1%85%ED%81%AC%20%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/ee3eecda-691a-40d1-a4d0-3ec2323b1eb7.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fee3eecda-691a-40d1-a4d0-3ec2323b1eb7.jpg&w=1080&q=75",
+          "path": "data/spot-images/ac07e43324ec45cc.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 뱅크 홀리데이 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/be1af4f5-4691-4cbb-b6eb-337e4b2ad598.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fbe1af4f5-4691-4cbb-b6eb-337e4b2ad598.jpg&w=1080&q=75",
+          "path": "data/spot-images/981350aaffd9bea3.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 뱅크 홀리데이 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/354fe6c7-6de1-40cc-9bf2-b095ca1aa1d8.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F354fe6c7-6de1-40cc-9bf2-b095ca1aa1d8.jpg&w=1080&q=75",
+          "path": "data/spot-images/a0376a3dbdfd8c45.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 뱅크 홀리데이 - 이미지 3"
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "name_ko": "무아레서점",
+      "address": "서울 동대문구 천호대로89길 9",
+      "category": "Experience",
+      "description_ko": "집, 도시, 건축 등 공간을 테마로 한 독립서점이다. 공유주택 내 위치하고 있으며 1층에 있는 식물가게, 카페, 양조장과 함께 공간을 꾸려나가고 있다. 안전한 테두리에서 서로 다른 무늬를 가진 사람들이 발생시키는 만남과 생각을 지향한다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EB%AC%B4%EC%95%84%EB%A0%88%EC%84%9C%EC%A0%90,37.56228522,127.06806426",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.56228522&lng=127.06806426&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EB%AC%B4%EC%95%84%EB%A0%88%EC%84%9C%EC%A0%90&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/0b737539-1f92-4abd-b8a8-07e8fb64ebde.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F0b737539-1f92-4abd-b8a8-07e8fb64ebde.jpg&w=1080&q=75",
+          "path": "data/spot-images/a09fe6641d679eb6.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 무아레서점 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/d6a6a127-b9f7-4323-9a63-c6663b3b6021.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fd6a6a127-b9f7-4323-9a63-c6663b3b6021.jpg&w=1080&q=75",
+          "path": "data/spot-images/93adf4aa654da19f.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 무아레서점 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/68846160-3a4f-4f57-bb30-85ec9f88b114.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F68846160-3a4f-4f57-bb30-85ec9f88b114.jpg&w=1080&q=75",
+          "path": "data/spot-images/13c63f17429f7dee.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 무아레서점 - 이미지 3"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/64f124a2-185c-4333-a37f-3dcd40935633.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F64f124a2-185c-4333-a37f-3dcd40935633.jpg&w=1080&q=75",
+          "path": null,
+          "alt": "2026 SEOUL DESIGN SPOT : 무아레서점 - 이미지 4"
+        }
+      ]
+    },
+    {
+      "number": 39,
+      "name_ko": "목로정원",
+      "address": "서울 성동구 서울숲2길 47",
+      "category": "Space",
+      "description_ko": "목로정원은 서울 성수동, 서울숲 근처에 위치한 꽃과 식물이 있는 원예 공간으로, 차와 커피를 즐기며 비건 & 글루텐프리 디저트와 음료를 맛볼 수 있는 카페이다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EB%AA%A9%EB%A1%9C%EC%A0%95%EC%9B%90,37.5463451,127.04401727",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.5463451&lng=127.04401727&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EB%AA%A9%EB%A1%9C%EC%A0%95%EC%9B%90&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/a8dbbf79-8b8a-44e7-942e-ad6d88d61bfe.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fa8dbbf79-8b8a-44e7-942e-ad6d88d61bfe.jpg&w=1080&q=75",
+          "path": "data/spot-images/12dd3d8a0d74dbf1.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 목로정원 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/976d6fb5-fa25-47fd-a800-d93bb7d20978.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F976d6fb5-fa25-47fd-a800-d93bb7d20978.jpg&w=1080&q=75",
+          "path": "data/spot-images/755524fa3ca099bb.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 목로정원 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/fcc00b96-8c04-48ba-b21d-64bd38bb3f87.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Ffcc00b96-8c04-48ba-b21d-64bd38bb3f87.jpg&w=1080&q=75",
+          "path": "data/spot-images/e6beac0162aa92ca.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 목로정원 - 이미지 3"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/b6581d3b-0fbc-4d85-94ca-36251b98c66f.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2Fb6581d3b-0fbc-4d85-94ca-36251b98c66f.jpg&w=1080&q=75",
+          "path": null,
+          "alt": "2026 SEOUL DESIGN SPOT : 목로정원 - 이미지 4"
+        }
+      ]
+    },
+    {
+      "number": 40,
+      "name_ko": "레이지 유스",
+      "address": "서울 성동구 무학로6길 22",
+      "category": "Space",
+      "description_ko": "왕십리의 작은 골목 안에 자리한 ‘레이지 유스’는 일상 속에서 카페와 바, 두 세계를 연결하는 실험적인 공간이다. 전체 면적은 크지 않지만 높은 층고 덕분에 시야가 시원하게 트이고, 체적이 주는 여유로움 덕분에 공간은 의외로 넉넉하게 느껴진다. 미니멀한 인테리어 속에서 머무는 이곳은 도시 속에서 잠시 숨을 고를 수 있는 아지트 같은 장소다.",
+      "source_url": "https://p.heypop.kr/curation/ys2enj",
+      "map_url": "https://map.kakao.com/link/map/2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EB%A0%88%EC%9D%B4%EC%A7%80%20%EC%9C%A0%EC%8A%A4,37.5650184,127.03251298",
+      "naver_map_url": "https://map.naver.com/p/entry/place?lat=37.5650184&lng=127.03251298&title=2026%20SEOUL%20DESIGN%20SPOT%20%3A%20%EB%A0%88%EC%9D%B4%EC%A7%80%20%EC%9C%A0%EC%8A%A4&zoom=15",
+      "images": [
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/13024637-a222-4aa3-8f39-9ae02fdcff1d.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F13024637-a222-4aa3-8f39-9ae02fdcff1d.jpg&w=1080&q=75",
+          "path": "data/spot-images/8a9ef5830e3bd1a6.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 레이지 유스 - 이미지 1"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/21d584a8-ef4f-4b1e-b06a-0b21b204f5b1.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F21d584a8-ef4f-4b1e-b06a-0b21b204f5b1.jpg&w=1080&q=75",
+          "path": "data/spot-images/cc9c2e9737fbdd13.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 레이지 유스 - 이미지 2"
+        },
+        {
+          "url": "https://heymap-app.s3.ap-northeast-2.amazonaws.com/popups/7112bcf9-2f2f-4f37-b39c-65a91b475a64.jpg",
+          "cache_url": "https://p.heypop.kr/_next/image?url=https%3A%2F%2Fheymap-app.s3.ap-northeast-2.amazonaws.com%2Fpopups%2F7112bcf9-2f2f-4f37-b39c-65a91b475a64.jpg&w=1080&q=75",
+          "path": "data/spot-images/7c54ee7463633bcb.jpg",
+          "alt": "2026 SEOUL DESIGN SPOT : 레이지 유스 - 이미지 3"
+        }
+      ]
+    }
+  ],
+  "image_download_failures": 0
+}

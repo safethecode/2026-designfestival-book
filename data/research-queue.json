@@ -1,0 +1,4824 @@
+{
+  "source_url": "https://seoul.designfestival.co.kr/exhibitor/?_sdf_year=2026",
+  "year": 2026,
+  "updated_at": "2026-11-30T22:40:13+09:00",
+  "purpose": "Public brand and homepage links for editorial verification of project titles and dates.",
+  "exhibitors": [
+    {
+      "slug": "heaz-10",
+      "name_ko": "(주)헤즈",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/heaz-10/",
+      "published_links": [
+        {
+          "url": "https://www.heaz.com/",
+          "host": "heaz.com",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "wgnb",
+      "name_ko": "더블유지앤비",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/wgnb/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/wgnb.kr/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://wgnb.kr/",
+          "host": "wgnb.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "d-origin",
+      "name_ko": "디오리진",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/d-origin/",
+      "published_links": [
+        {
+          "url": "https://d-origin.co.kr/",
+          "host": "d-origin.co.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/d_origin_official/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "labotory-2",
+      "name_ko": "라보토리",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/labotory-2/",
+      "published_links": [
+        {
+          "url": "http://www.labotory.com/",
+          "host": "labotory.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/labotory_official/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "swna",
+      "name_ko": "에스더블유앤에이",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/swna/",
+      "published_links": [
+        {
+          "url": "https://theswna.com/en",
+          "host": "theswna.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/swna.office/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "ohseven",
+      "name_ko": "오세븐",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/ohseven/",
+      "published_links": [
+        {
+          "url": "https://www.ohseven.co.kr",
+          "host": "ohseven.co.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/ohseven_design",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "owhyworks",
+      "name_ko": "오와이웍스",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/owhyworks/",
+      "published_links": [
+        {
+          "url": "https://www.owhyworks.com",
+          "host": "owhyworks.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/owhyworks",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "oftn-studio",
+      "name_ko": "오픈스튜디오",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/oftn-studio/",
+      "published_links": [
+        {
+          "url": "https://oftn.kr",
+          "host": "oftn.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/oftn.kr",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "everyday-practice",
+      "name_ko": "일상의실천",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/everyday-practice/",
+      "published_links": [
+        {
+          "url": "https://everyday-practice.com",
+          "host": "everyday-practice.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/hello_ep/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "thomas-studio-2",
+      "name_ko": "토마스스튜디오",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/thomas-studio-2/",
+      "published_links": [
+        {
+          "url": "https://www.thomas-studio.kr",
+          "host": "thomas-studio.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/thomas_studio_official/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "gwangmyeong-c-f",
+      "name_ko": "(재)광명문화재단",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/gwangmyeong-c-f/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/gmcf.official",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "heaz-9",
+      "name_ko": "(주)헤즈",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/heaz-9/",
+      "published_links": [
+        {
+          "url": "https://www.heaz.com/",
+          "host": "heaz.com",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "tactile-siloam",
+      "name_ko": "@텍타일 실로암",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/tactile-siloam/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/tactile_siloam/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "iddat",
+      "name_ko": "IDDAT",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/iddat/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "pafg-nhcb",
+      "name_ko": "P:AFG뉴함창클럽",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/pafg-nhcb/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/project__afg/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "keedle",
+      "name_ko": "고체가글 키들",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/keedle/",
+      "published_links": [
+        {
+          "url": "https://keedle.co.kr",
+          "host": "keedle.co.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/keedle.official/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "golden-olive",
+      "name_ko": "골든올리브",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/golden-olive/",
+      "published_links": [
+        {
+          "url": "https://goldenolive.works",
+          "host": "goldenolive.works",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/goldenolive.works/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "craft-design",
+      "name_ko": "공예디자인 전문인력",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/craft-design/",
+      "published_links": [
+        {
+          "url": "https://www.gdc.or.kr/",
+          "host": "gdc.or.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/gidp_gwangju",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "grotto-seoul",
+      "name_ko": "그로토서울",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/grotto-seoul/",
+      "published_links": [
+        {
+          "url": "https://grotto.seoul.kr",
+          "host": "grotto.seoul.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/grotto.seoul.kr/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "zonefeel-eyewear-3",
+      "name_ko": "김종필안경",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/zonefeel-eyewear-3/",
+      "published_links": [
+        {
+          "url": "https://designshower.com/",
+          "host": "designshower.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/designshower_atelier/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.instagram.com/zonefeelkim/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "kimtokki-yoga",
+      "name_ko": "김토끼 요가",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/kimtokki-yoga/",
+      "published_links": [
+        {
+          "url": "https://litt.ly/kimtokki_yoga",
+          "host": "litt.ly",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/kimtokki_yoga",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://m.blog.naver.com/kimkj0626",
+          "host": "m.blog.naver.com",
+          "kind": "other",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://smartstore.naver.com/kimtokki_shop",
+          "host": "smartstore.naver.com",
+          "kind": "other",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://naver.me/GYDXbNQ1",
+          "host": "naver.me",
+          "kind": "website",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "haneul-kim",
+      "name_ko": "김하늘",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/haneul-kim/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/neulkeem",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "gitdeum",
+      "name_ko": "깃듦",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/gitdeum/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "ninefive",
+      "name_ko": "나인파이브",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/ninefive/",
+      "published_links": [
+        {
+          "url": "https://www.ninefive.com/",
+          "host": "ninefive.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/ninefive_digitaldesign/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://kr.linkedin.com/company/ninefive",
+          "host": "kr.linkedin.com",
+          "kind": "other",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "knotknot",
+      "name_ko": "낫낫",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/knotknot/",
+      "published_links": [
+        {
+          "url": "http://www.knotknot.co.kr",
+          "host": "knotknot.co.kr",
+          "kind": "instagram",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "nelna",
+      "name_ko": "낼나",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/nelna/",
+      "published_links": [
+        {
+          "url": "https://nelna.shop/",
+          "host": "nelna.shop",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/nelna.shop/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "napsandknives",
+      "name_ko": "냅스앤나이브스",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/napsandknives/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/napsandknives/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.napsandknives.com/",
+          "host": "napsandknives.com",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "note-on",
+      "name_ko": "노톤",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/note-on/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/noteon.kr/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://smartstore.naver.com/note_on",
+          "host": "smartstore.naver.com",
+          "kind": "website",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "lunettel-2",
+      "name_ko": "눈에뜰",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/lunettel-2/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/lunettel_eyewear",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.lunettel.com",
+          "host": "lunettel.com",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "davich",
+      "name_ko": "다비치 안경",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/davich/",
+      "published_links": [
+        {
+          "url": "https://www.davichmarket.com/",
+          "host": "davichmarket.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/davich.official/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://davich.com/",
+          "host": "davich.com",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "dasoop-x-dodore",
+      "name_ko": "다숲 × 도도리",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/dasoop-x-dodore/",
+      "published_links": [
+        {
+          "url": "http://www.dasoop.com",
+          "host": "dasoop.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/dasoop_in",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "kind-glass",
+      "name_ko": "다정한 유리",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/kind-glass/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/kindglass_studio/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "damda-package-2",
+      "name_ko": "담다패키지",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/damda-package-2/",
+      "published_links": [
+        {
+          "url": "https://p-damda.com/",
+          "host": "p-damda.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/damda.package/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "did",
+      "name_ko": "대구대 산업디자인",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/did/",
+      "published_links": [
+        {
+          "url": "http://didshow.daegu.ac.kr/",
+          "host": "didshow.daegu.ac.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/_du_did_/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "theleeho",
+      "name_ko": "더리호",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/theleeho/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/the_leeho",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "duitproject-2",
+      "name_ko": "더트프로젝트",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/duitproject-2/",
+      "published_links": [
+        {
+          "url": "https://www.duitproject.kr",
+          "host": "duitproject.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/duitproject.kr/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "dailystitch",
+      "name_ko": "데일리스티치",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/dailystitch/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/dailystitch20",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "dokkaebi-atelier",
+      "name_ko": "도깨비 화방",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/dokkaebi-atelier/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "doahse-ceramics-2",
+      "name_ko": "도아세",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/doahse-ceramics-2/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/doahse/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "drawingday",
+      "name_ko": "드로잉데이",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/drawingday/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/drawingday.kr/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "the-other-threads",
+      "name_ko": "디어더스레드",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/the-other-threads/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/this_is_yeongy/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "design-meaning-2",
+      "name_ko": "디자인 미닝",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/design-meaning-2/",
+      "published_links": [
+        {
+          "url": "https://designmeaning.creatorlink.net/_preview/",
+          "host": "designmeaning.creatorlink.net",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/design_meaning/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "design-wing",
+      "name_ko": "디자인 윙(한글락)",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/design-wing/",
+      "published_links": [
+        {
+          "url": "https://designwing.co.kr",
+          "host": "designwing.co.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/designwing_/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "designssac-2",
+      "name_ko": "디자인싹",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/designssac-2/",
+      "published_links": [
+        {
+          "url": "https://www.designssac.co.kr/",
+          "host": "designssac.co.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/designssac/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "wraps-boh",
+      "name_ko": "랩스보",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/wraps-boh/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/wrapsboh_official/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://wrapsboh.com/",
+          "host": "wrapsboh.com",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "redearsclub",
+      "name_ko": "레드이어스클럽",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/redearsclub/",
+      "published_links": [
+        {
+          "url": "https://www.soshyety.shop",
+          "host": "soshyety.shop",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/redearsclub/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "localxlocal",
+      "name_ko": "로컬바이로컬",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/localxlocal/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "loov",
+      "name_ko": "루브",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/loov/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/turn_ur_loov",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "liberteco",
+      "name_ko": "리베르떼코",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/liberteco/",
+      "published_links": [
+        {
+          "url": "https://liberteliving.co.kr/",
+          "host": "liberteliving.co.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/liberte_living/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.instagram.com/liberte_living_official/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.youtube.com/@리베르떼코",
+          "host": "youtube.com",
+          "kind": "other",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "rysm",
+      "name_ko": "리즘",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/rysm/",
+      "published_links": [
+        {
+          "url": "https://www.rysmstudio.com",
+          "host": "rysmstudio.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/rysm_is_here/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "linda-pro",
+      "name_ko": "린다 프로",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/linda-pro/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/linda_pro_design/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.lindapro.cz",
+          "host": "lindapro.cz",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://cz.linkedin.com/in/linda-proch%C3%A1zka-a1394634",
+          "host": "cz.linkedin.com",
+          "kind": "other",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "marshmallowtrampolin",
+      "name_ko": "마시멜로트램펄린",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/marshmallowtrampolin/",
+      "published_links": [
+        {
+          "url": "https://www.marshmallowtrampoline.com/",
+          "host": "marshmallowtrampoline.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/marshmallowtrampoline/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "maco",
+      "name_ko": "마코",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/maco/",
+      "published_links": [
+        {
+          "url": "https://macogroup.kr/",
+          "host": "macogroup.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/maco_design/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "memelt-2",
+      "name_ko": "메멜트",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/memelt-2/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/memelt_dessert",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://smartstore.naver.com/memelt",
+          "host": "smartstore.naver.com",
+          "kind": "website",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "park-hyun-jong",
+      "name_ko": "메탈플레이어 박현종",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/park-hyun-jong/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/jong_metalplayer/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.instagram.com/metalplayer_original/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "movio",
+      "name_ko": "모비오",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/movio/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/movio_kr/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "mothw-studio",
+      "name_ko": "모쓰 스튜디오",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/mothw-studio/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/mothw.studio",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://mothwstudio.com",
+          "host": "mothwstudio.com",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "moa",
+      "name_ko": "모아",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/moa/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/moa.uuu",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "mhom",
+      "name_ko": "몸의표정",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/mhom/",
+      "published_links": [
+        {
+          "url": "https://mhom-ent.kr",
+          "host": "mhom-ent.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/mhom_ent",
+          "host": "instagram.com",
+          "kind": "website",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "munanist",
+      "name_ko": "무나니스트",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/munanist/",
+      "published_links": [
+        {
+          "url": "http://munanist.com",
+          "host": "munanist.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/munan_ist/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.instagram.com/mudeonist/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://brunch.co.kr/@munanist",
+          "host": "brunch.co.kr",
+          "kind": "other",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.youtube.com/@munanist",
+          "host": "youtube.com",
+          "kind": "other",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "moomiyeong",
+      "name_ko": "무미영",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/moomiyeong/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/moomiyeong",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "muhehe",
+      "name_ko": "무헤헤",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/muhehe/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/3muhehe/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.instagram.com/justbear0/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.instagram.com/the.jidoo/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.instagram.com/pettydust/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "culturecitytongyeong",
+      "name_ko": "문화도시통영",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/culturecitytongyeong/",
+      "published_links": [
+        {
+          "url": "https://tycc.or.kr/",
+          "host": "tycc.or.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/culturecity_tongyeong/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "mino",
+      "name_ko": "미노",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/mino/",
+      "published_links": [
+        {
+          "url": "https://ado-mino.com/",
+          "host": "ado-mino.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/ado_mino_official/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "industrial-design",
+      "name_ko": "백석 산업디자인",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/industrial-design/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/bu.id.18",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "starlight-chungha",
+      "name_ko": "별빛청하",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/starlight-chungha/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "repairing",
+      "name_ko": "보석공방 리페어링",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/repairing/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "bokit",
+      "name_ko": "보킷",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/bokit/",
+      "published_links": [
+        {
+          "url": "https://bokit.co.kr/",
+          "host": "bokit.co.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/bokit.official/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "bigshop",
+      "name_ko": "부산 브랜드숍",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/bigshop/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "vivalorre",
+      "name_ko": "비바로레",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/vivalorre/",
+      "published_links": [
+        {
+          "url": "https://vivalorre.com",
+          "host": "vivalorre.com",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "visualstoryteller",
+      "name_ko": "비주얼스토리텔러",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/visualstoryteller/",
+      "published_links": [
+        {
+          "url": "https://www.visteller.com",
+          "host": "visteller.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/visualstoryteller",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "petit-factory",
+      "name_ko": "쁘띠팩토리",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/petit-factory/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/petitfactory_official/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "http://www.petitfactory.net",
+          "host": "petitfactory.net",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.petitfactory.co.kr",
+          "host": "petitfactory.co.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "socksmith",
+      "name_ko": "삭스미스",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/socksmith/",
+      "published_links": [
+        {
+          "url": "https://www.socksmith.kr/",
+          "host": "socksmith.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/socksmithkorea/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "sukchulmok",
+      "name_ko": "석철목",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/sukchulmok/",
+      "published_links": [
+        {
+          "url": "http://www.sukchulmok.com/",
+          "host": "sukchulmok.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/sukchulmok/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "charade-show-2",
+      "name_ko": "셔레이드쇼",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/charade-show-2/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/charadeshow/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://charadeshow.com",
+          "host": "charadeshow.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1tgIjkIkXEkjDtJbK34k1xcF5cA1icrem/view?usp=drive_link",
+          "host": "drive.google.com",
+          "kind": "other",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "soseuly",
+      "name_ko": "소슬히",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/soseuly/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/soseuly_",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "sonkkeutbee-4",
+      "name_ko": "손끋비",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/sonkkeutbee-4/",
+      "published_links": [
+        {
+          "url": "https://www.sonkkeutbee.co.kr/",
+          "host": "sonkkeutbee.co.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/sonkkeutbee",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "record-the-moment",
+      "name_ko": "순간을 아로새기다",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/record-the-moment/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/joyyj_",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "sulsul-recipe-2",
+      "name_ko": "술술레시피",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/sulsul-recipe-2/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/sulsul_recipe/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.sulsulrecipe.com",
+          "host": "sulsulrecipe.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://smartstore.naver.com/sulsul-recipe",
+          "host": "smartstore.naver.com",
+          "kind": "other",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "shellang-2",
+      "name_ko": "쉘랑 코리아",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/shellang-2/",
+      "published_links": [
+        {
+          "url": "https://shellang.kr/",
+          "host": "shellang.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/shellang_k_official",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "supersox",
+      "name_ko": "슈퍼삭스",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/supersox/",
+      "published_links": [
+        {
+          "url": "https://smartstore.naver.com/supersox",
+          "host": "smartstore.naver.com",
+          "kind": "website",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "studio-ogru",
+      "name_ko": "스튜디오 오그루",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/studio-ogru/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/ogru.shop",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://studioogru.com",
+          "host": "studioogru.com",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "sserpe-3",
+      "name_ko": "쎄르페",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/sserpe-3/",
+      "published_links": [
+        {
+          "url": "http://www.thesserpe.com",
+          "host": "thesserpe.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "http://www.instagram.com/sserpe_official",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "aramchae",
+      "name_ko": "아람채리빙",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/aramchae/",
+      "published_links": [
+        {
+          "url": "http://www.miiseum.com",
+          "host": "miiseum.com",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "rla-arelei",
+      "name_ko": "아렐레이",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/rla-arelei/",
+      "published_links": [
+        {
+          "url": "https://www.rla.kr/",
+          "host": "rla.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "beautifulstore",
+      "name_ko": "아름다운가게",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/beautifulstore/",
+      "published_links": [
+        {
+          "url": "https://www.beautifulstore.org",
+          "host": "beautifulstore.org",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/_beautiful_store_",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "arthands",
+      "name_ko": "아트핸즈",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/arthands/",
+      "published_links": [
+        {
+          "url": "http://www.arthands.co.kr/",
+          "host": "arthands.co.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://blog.naver.com/arthands03",
+          "host": "blog.naver.com",
+          "kind": "other",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "alouettee",
+      "name_ko": "알루에티",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/alouettee/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "additable-2",
+      "name_ko": "애디터블",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/additable-2/",
+      "published_links": [
+        {
+          "url": "https://www.additable.shop/",
+          "host": "additable.shop",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/additable/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "aunog",
+      "name_ko": "어녹",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/aunog/",
+      "published_links": [
+        {
+          "url": "http://www.aunog.com",
+          "host": "aunog.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/aunog_official/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "avengers-wine-2",
+      "name_ko": "어벤져스와인",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/avengers-wine-2/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "underthing",
+      "name_ko": "언더띵",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/underthing/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/underthing_official",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.underthing.kr/",
+          "host": "underthing.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "evelab",
+      "name_ko": "에브랩",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/evelab/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/evelab.studio",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://smartstore.naver.com/evelab",
+          "host": "smartstore.naver.com",
+          "kind": "website",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "onheuk-2",
+      "name_ko": "오늑",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/onheuk-2/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/onheuk.official/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://onheuk.kr/",
+          "host": "onheuk.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "oase",
+      "name_ko": "오아서",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/oase/",
+      "published_links": [
+        {
+          "url": "https://www.studio-oase.net/",
+          "host": "studio-oase.net",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/designstudio.oase/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "o-check",
+      "name_ko": "오첵",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/o-check/",
+      "published_links": [
+        {
+          "url": "https://www.o-check.net/",
+          "host": "o-check.net",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/ocheckdesigngraphics/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "yulim-daleworks",
+      "name_ko": "유림 / 데일웍스",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/yulim-daleworks/",
+      "published_links": [
+        {
+          "url": "https://yulimcover.com/",
+          "host": "yulimcover.com",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "lee-hye-yong-2",
+      "name_ko": "이혜용",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/lee-hye-yong-2/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/lhy.ceramic",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://lhyceramic.myportfolio.com",
+          "host": "lhyceramic.myportfolio.com",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "inoff-4",
+      "name_ko": "인오프",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/inoff-4/",
+      "published_links": [
+        {
+          "url": "https://www.behance.net/inoff_design",
+          "host": "behance.net",
+          "kind": "website",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.instagram.com/inoff_design_",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "digital-still-life",
+      "name_ko": "전산정물(電算靜物)",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/digital-still-life/",
+      "published_links": [
+        {
+          "url": "http://www.kimseonggohn.com",
+          "host": "kimseonggohn.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/pie_in__the___sky",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "jeonjinmoonhwasa",
+      "name_ko": "전진문화사",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/jeonjinmoonhwasa/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "jinju-peach",
+      "name_ko": "진주 복숭아주",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/jinju-peach/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "chorokdongsaek",
+      "name_ko": "초록동색",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/chorokdongsaek/",
+      "published_links": [
+        {
+          "url": "http://www.chorokdongsaek.com/",
+          "host": "chorokdongsaek.com",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "kara-young-2",
+      "name_ko": "카라영 인센스",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/kara-young-2/",
+      "published_links": [
+        {
+          "url": "https://www.karayoung.com",
+          "host": "karayoung.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/karayoung_official",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "kove-seoul",
+      "name_ko": "커브서울",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/kove-seoul/",
+      "published_links": [
+        {
+          "url": "https://kove-seoul.com",
+          "host": "kove-seoul.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/kove_seoul/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "composition-studio",
+      "name_ko": "컴포지션스튜디오",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/composition-studio/",
+      "published_links": [
+        {
+          "url": "https://www.compositionstudio.kr/",
+          "host": "compositionstudio.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/composition_studio_kr/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "cutpressstaple",
+      "name_ko": "컷프레스스테이플",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/cutpressstaple/",
+      "published_links": [
+        {
+          "url": "https://cutpressstaple.com",
+          "host": "cutpressstaple.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/cutpressstaple/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "k-box",
+      "name_ko": "케이박스",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/k-box/",
+      "published_links": [
+        {
+          "url": "https://www.esstyle.co.kr/WORK",
+          "host": "esstyle.co.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/new_esstyle/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "cobalt",
+      "name_ko": "코발트사회적협동조합",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/cobalt/",
+      "published_links": [
+        {
+          "url": "https://cobaltcoop.com/",
+          "host": "cobaltcoop.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/roundgcafe",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "klio-mobility",
+      "name_ko": "클리오 모빌리티",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/klio-mobility/",
+      "published_links": [
+        {
+          "url": "https://www.mulebykliodesign.com/",
+          "host": "mulebykliodesign.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/mule_by_kliodesign/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "kishcave",
+      "name_ko": "키쉬케이브",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/kishcave/",
+      "published_links": [
+        {
+          "url": "https://kishcave.kr/",
+          "host": "kishcave.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/kishcave.zip/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "kioskkiosk-2",
+      "name_ko": "키오스크키오스크",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/kioskkiosk-2/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "kimmming-studio",
+      "name_ko": "킴밍스튜디오",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/kimmming-studio/",
+      "published_links": [
+        {
+          "url": "https://kimmming-studio.com",
+          "host": "kimmming-studio.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/_kimmming",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "keep-it-in-a-set",
+      "name_ko": "킵잇인어셋",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/keep-it-in-a-set/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/keepitinaset/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://keepitinaset.com/",
+          "host": "keepitinaset.com",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "type-material",
+      "name_ko": "타입 매터리얼",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/type-material/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/nutype.info/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.instagram.com/taengtype/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "toso",
+      "name_ko": "토소",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/toso/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/toso.kr/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://toso.kr",
+          "host": "toso.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "patternflow",
+      "name_ko": "패턴플로우",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/patternflow/",
+      "published_links": [
+        {
+          "url": "https://patternflow.work/",
+          "host": "patternflow.work",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/patternflow.work/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "fefehaus",
+      "name_ko": "페페하우스",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/fefehaus/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/fefehaus/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.fefehaus.com/",
+          "host": "fefehaus.com",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "pcda-by-foma",
+      "name_ko": "포니정디자인아카데미",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/pcda-by-foma/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "pauline-louise",
+      "name_ko": "폴린루이즈 스튜디오",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/pauline-louise/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/paulinelouise.studio/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://tender-fabric-049789.framer.app/",
+          "host": "tender-fabric-049789.framer.app",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "poohlovel",
+      "name_ko": "푸러블",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/poohlovel/",
+      "published_links": [
+        {
+          "url": "https://akei.shop/",
+          "host": "akei.shop",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/poohlovel_official/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "piglab-2",
+      "name_ko": "피그랩",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/piglab-2/",
+      "published_links": [
+        {
+          "url": "https://www.pig-lab.com/",
+          "host": "pig-lab.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/piglab.official/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "peace9-by-peacehana-2",
+      "name_ko": "피스나인",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/peace9-by-peacehana-2/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "piece-of-tomorrow-2",
+      "name_ko": "피스오브토마로우",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/piece-of-tomorrow-2/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "poq-2",
+      "name_ko": "피오큐",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/poq-2/",
+      "published_links": [
+        {
+          "url": "http://www.poq.kr",
+          "host": "poq.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "http://www.instagram.com/poq.kr",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "dream-gream-3",
+      "name_ko": "한성자동차 드림그림",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/dream-gream-3/",
+      "published_links": [
+        {
+          "url": "https://dream-gream.co.kr/",
+          "host": "dream-gream.co.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/dream_gream/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "habit-us",
+      "name_ko": "해비터스",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/habit-us/",
+      "published_links": [
+        {
+          "url": "https://habit-us.kr",
+          "host": "habit-us.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/habitus.kr",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "heyc",
+      "name_ko": "헤이씨",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/heyc/",
+      "published_links": [
+        {
+          "url": "https://heyc-story.com/",
+          "host": "heyc-story.com",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "hongik-visual-design",
+      "name_ko": "홍익대 시각디자인과",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/hongik-visual-design/",
+      "published_links": [
+        {
+          "url": "https://sidi.hongik.ac.kr/",
+          "host": "sidi.hongik.ac.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/hivcdofficial/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "hid",
+      "name_ko": "홍익대학교산업디자인",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/hid/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/hongik.id.degreeshow",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "heedagarden",
+      "name_ko": "희다가든",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/heedagarden/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/heedagarden/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://heedagarden.com",
+          "host": "heedagarden.com",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "hipbuz",
+      "name_ko": "힙부즈",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/hipbuz/",
+      "published_links": [
+        {
+          "url": "https://onlymoment.kr/",
+          "host": "onlymoment.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/hipbuz_",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "kim-sungdong-2",
+      "name_ko": "김성동",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/kim-sungdong-2/",
+      "published_links": [
+        {
+          "url": "https://greenwaycourt.com/",
+          "host": "greenwaycourt.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/greenwaycourt.zip/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "kim-seungki",
+      "name_ko": "김승기",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/kim-seungki/",
+      "published_links": [
+        {
+          "url": "https://fabor.kr/",
+          "host": "fabor.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/fabor.objet/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "kim-yujin-lee-hannah",
+      "name_ko": "김유진, 이한나",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/kim-yujin-lee-hannah/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "jeonghyeon-kim",
+      "name_ko": "김정현",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/jeonghyeon-kim/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/haeni_made/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "kim-judam-park-misun",
+      "name_ko": "김주담, 박미선",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/kim-judam-park-misun/",
+      "published_links": [
+        {
+          "url": "https://studiopcpc.com/",
+          "host": "studiopcpc.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/peacepeace_studio",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "hyunji-kim",
+      "name_ko": "김현지",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/hyunji-kim/",
+      "published_links": [
+        {
+          "url": "https://www.mondkim.com",
+          "host": "mondkim.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/mondkim",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.mondkimedition.com",
+          "host": "mondkimedition.com",
+          "kind": "other",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "seunghyun-roh",
+      "name_ko": "노승현",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/seunghyun-roh/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/robotic_design",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "hyunju-roh",
+      "name_ko": "노현주",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/hyunju-roh/",
+      "published_links": [
+        {
+          "url": "https://studiodustdust.com",
+          "host": "studiodustdust.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://instagram.com/studio.dustdust",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "no-hyeong-o-lee-su-min",
+      "name_ko": "노형오 / 이수민",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/no-hyeong-o-lee-su-min/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "myoung-subeen",
+      "name_ko": "명수빈",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/myoung-subeen/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/studio_anodo",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "moon-jungmi",
+      "name_ko": "문정미",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/moon-jungmi/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/esormii",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "moon-jihee",
+      "name_ko": "문지희",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/moon-jihee/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/moonjiroom/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "park-ji-seon",
+      "name_ko": "박지선",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/park-ji-seon/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/seeonpark_",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "park-jinho-2",
+      "name_ko": "박진호",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/park-jinho-2/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/moonybunny.official/",
+          "host": "instagram.com",
+          "kind": "website",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "hyejin-park",
+      "name_ko": "박혜진",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/hyejin-park/",
+      "published_links": [
+        {
+          "url": "https://thewhitecladpeople.com",
+          "host": "thewhitecladpeople.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/thewhitecladpeople",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "sung-jonghyup",
+      "name_ko": "성종협",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/sung-jonghyup/",
+      "published_links": [
+        {
+          "url": "https://graftmen.com/",
+          "host": "graftmen.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/graftmen/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.instagram.com/ourbluspring",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "son-danbee-2",
+      "name_ko": "손단비",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/son-danbee-2/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/studio_aaroc/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://studioaaroc.com",
+          "host": "studioaaroc.com",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "song-inwoo",
+      "name_ko": "송인우",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/song-inwoo/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/siwoo____o/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "oh-sumin",
+      "name_ko": "오수민",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/oh-sumin/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "younghyun-won",
+      "name_ko": "원영현",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/younghyun-won/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/won.human",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "junsung-won-hayong-kim",
+      "name_ko": "원준성, 김하용",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/junsung-won-hayong-kim/",
+      "published_links": [
+        {
+          "url": "https://newgreyform.com/",
+          "host": "newgreyform.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/newgreyform/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://blog.naver.com/newgreyform",
+          "host": "blog.naver.com",
+          "kind": "other",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "yu-donghwan",
+      "name_ko": "유동환",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/yu-donghwan/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/yu.thegiver/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "juyoung-yook",
+      "name_ko": "육주영",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/juyoung-yook/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/yookjuyoung/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "yoon-kyungsik%e3%86%8djin-minji",
+      "name_ko": "윤경식ㆍ진민지",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/yoon-kyungsik%e3%86%8djin-minji/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/onheuk.official/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://onheuk.kr/",
+          "host": "onheuk.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "leesubin",
+      "name_ko": "이수빈",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/leesubin/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "lee-seung-won",
+      "name_ko": "이승원",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/lee-seung-won/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "seungjae-lee",
+      "name_ko": "이승재",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/seungjae-lee/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "jin-lee",
+      "name_ko": "이승진",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/jin-lee/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/leesngjin/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://leesngjin.com/",
+          "host": "leesngjin.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.in-betweenx.site/",
+          "host": "in-betweenx.site",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "lee-wooyeon",
+      "name_ko": "이우연",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/lee-wooyeon/",
+      "published_links": [],
+      "status": "no_published_links"
+    },
+    {
+      "slug": "yi-yuna",
+      "name_ko": "이유나",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/yi-yuna/",
+      "published_links": [
+        {
+          "url": "https://www.jancheest.com",
+          "host": "jancheest.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/jancheest",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "lee-yunha-ryu-hyeongrae",
+      "name_ko": "이윤하, 류형래",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/lee-yunha-ryu-hyeongrae/",
+      "published_links": [
+        {
+          "url": "https://www.deniq.co.kr",
+          "host": "deniq.co.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/deniq.official/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "jiwon-lee",
+      "name_ko": "이지원",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/jiwon-lee/",
+      "published_links": [
+        {
+          "url": "https://ezpzlaboratory.com",
+          "host": "ezpzlaboratory.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/ezpz.lab",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://www.behance.net/ZlWON",
+          "host": "behance.net",
+          "kind": "other",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "lee-hayoung",
+      "name_ko": "이하영",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/lee-hayoung/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/onott.studio",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "jang-sungsu",
+      "name_ko": "장성수",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/jang-sungsu/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/j.sungsu",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "jang-jahyeon",
+      "name_ko": "장자현",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/jang-jahyeon/",
+      "published_links": [
+        {
+          "url": "https://owswall.com/",
+          "host": "owswall.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/ow.swall_official",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "jeongjisu",
+      "name_ko": "정지수",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/jeongjisu/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/mickey_jisu/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        },
+        {
+          "url": "https://design.co.kr/young/oojisuoo/",
+          "host": "design.co.kr",
+          "kind": "website",
+          "status": "published_website_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "jiwon-jung",
+      "name_ko": "정지원",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/jiwon-jung/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/zione_zone/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "jung-jiyun",
+      "name_ko": "정지윤",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/jung-jiyun/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/_jinuti",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "jeong-chaebeen-park-jimin",
+      "name_ko": "정채빈, 박지민",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/jeong-chaebeen-park-jimin/",
+      "published_links": [
+        {
+          "url": "https://komoseoul.com/",
+          "host": "komoseoul.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/komo.seoul/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "youngjin-cho-oneseo-choi",
+      "name_ko": "조영진, 최원서",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/youngjin-cho-oneseo-choi/",
+      "published_links": [
+        {
+          "url": "https://ilmiworks.com/",
+          "host": "ilmiworks.com",
+          "kind": "website",
+          "status": "published_website_link"
+        },
+        {
+          "url": "https://www.instagram.com/ilmiworks/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "cha-mi-so-rang-2",
+      "name_ko": "차미소랑",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/cha-mi-so-rang-2/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/carmisorang/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "han-seungwoo",
+      "name_ko": "한승우",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/han-seungwoo/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/sgwoo_woodworking",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    },
+    {
+      "slug": "heo-jungwoo-choi-sooa",
+      "name_ko": "허정우, 최수아",
+      "source_url": "https://seoul.designfestival.co.kr/exhibitor/heo-jungwoo-choi-sooa/",
+      "published_links": [
+        {
+          "url": "https://www.instagram.com/geoli_official/",
+          "host": "instagram.com",
+          "kind": "instagram",
+          "status": "published_platform_link"
+        }
+      ],
+      "status": "ready_for_editorial_review"
+    }
+  ],
+  "sites": {
+    "heaz.com": {
+      "homepage": "https://www.heaz.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://www.heaz.com/WORK",
+          "label": "WORK",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.heaz.com/new-project",
+          "label": "New Project",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.heaz.com/WORK/?q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6NDt9&bmode=view&idx=169533827&t=board",
+          "label": "Torriden X Sephora Launching Seeding KitThe Torriden Seeding Kit, created to commemorate the brand’s",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.heaz.com/WORK/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175204771&t=board",
+          "label": "CCLIME BEAUTY BRANDING & PACKAGE DESIGNWe designed the logo and packaging for CCLIME BEAUTY, a new c",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.heaz.com/WORK/?q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6MTt9&bmode=view&idx=175200525&t=board",
+          "label": "HANA FINANCIAL GROUP G-DRAGON 3 CARD PACKAGE SERIESCREATED THROUGH A COLLABORATION BETWEEN HANA FINA",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.heaz.com/WORK/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175204003&t=board",
+          "label": "CKD DERMAGRAM BRANDING& PACKAGE DESIGNDERMAGRAM is a compound name combining Derma and Program, repr",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.heaz.com/WORK/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175205392&t=board",
+          "label": "29CM NIKE MOON SHOE SPECIAL SEEDING KIT DESIGNThis is 29CM's special seeding kit, created to mark th",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.heaz.com/WORK/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=171651266&t=board",
+          "label": "EA SPORTS FC INVITATION KITHIS PROJECT IS AN INVITATION KIT CREATED TO ANNOUNCE THE GLOBAL REBRANDIN",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.heaz.com/WORK/?q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6Mjt9&bmode=view&idx=175188142&t=board",
+          "label": "LOTTE DEPARTMENT STORE 2025 ADVENT CALENDARTHIS ADVENT CALENDAR WAS CREATED FOR VIP CLIENTS OF LOTTE",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.heaz.com/WORK/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=171650809&t=board",
+          "label": "CHÉRIEXX 25SS SEEDING KIT WE CREATED THE SEEDING KIT FOR CHÉRIEXX’S 25SS SEASON, “MY FEVER DREAMS.”",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.heaz.com/WORK/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=171650116&t=board",
+          "label": "HANYUL US SEPHORA LAUNCHING VIP KITTO CELEBRATE HANYUL’S LAUNCH AT SEPHORA IN THE UNITED STATES, HEA",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.heaz.com/WORK/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=157896084&t=board",
+          "label": "ELPPA ONE APPLE PER CAN SEEDING KITThe word 'APPLE' spelled backward is 'ELPPA.' To promote ELPPA, a",
+          "status": "candidate"
+        }
+      ]
+    },
+    "wgnb.kr": {
+      "homepage": "https://wgnb.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://wgnb.kr/project/",
+          "label": "project",
+          "status": "candidate"
+        },
+        {
+          "url": "https://wgnb.kr/project/osulloc-tea-library/",
+          "label": "project/osulloc-tea-library",
+          "status": "candidate"
+        },
+        {
+          "url": "https://wgnb.kr/project/kansong-art-museum/",
+          "label": "project/kansong-art-museum",
+          "status": "candidate"
+        },
+        {
+          "url": "https://wgnb.kr/project/the-arc-namsan-2/",
+          "label": "project/the-arc-namsan-2",
+          "status": "candidate"
+        },
+        {
+          "url": "https://wgnb.kr/project/the-arc-namsan/",
+          "label": "project/the-arc-namsan",
+          "status": "candidate"
+        },
+        {
+          "url": "https://wgnb.kr/project/another-kind-of-harmony/",
+          "label": "project/another-kind-of-harmony",
+          "status": "candidate"
+        },
+        {
+          "url": "https://wgnb.kr/project/kmu-conference-room-106/",
+          "label": "project/kmu-conference-room-106",
+          "status": "candidate"
+        },
+        {
+          "url": "https://wgnb.kr/project/the-lightness-of-things/",
+          "label": "project/the-lightness-of-things",
+          "status": "candidate"
+        },
+        {
+          "url": "https://wgnb.kr/project/mega-phactory/",
+          "label": "project/mega-phactory",
+          "status": "candidate"
+        },
+        {
+          "url": "https://wgnb.kr/project/olive-better-gwanghwamun/",
+          "label": "project/olive-better-gwanghwamun",
+          "status": "candidate"
+        },
+        {
+          "url": "https://wgnb.kr/project/national-museum-buyeo/",
+          "label": "project/national-museum-buyeo",
+          "status": "candidate"
+        },
+        {
+          "url": "https://wgnb.kr/project/kohler-studio-flagship-store/",
+          "label": "project/kohler-studio-flagship-store",
+          "status": "candidate"
+        }
+      ]
+    },
+    "d-origin.co.kr": {
+      "homepage": "https://d-origin.co.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://d-origin.co.kr/Works",
+          "label": "Works",
+          "status": "candidate"
+        },
+        {
+          "url": "https://d-origin.co.kr/Works/view/6363303",
+          "label": "Liaison de LOREN Perfumed Hand Cream",
+          "status": "candidate"
+        },
+        {
+          "url": "https://d-origin.co.kr/Works/view/6359957",
+          "label": "OB Beer Charlang",
+          "status": "candidate"
+        },
+        {
+          "url": "https://d-origin.co.kr/Works/view/6349718",
+          "label": "Kuoca Solid Perfume",
+          "status": "candidate"
+        },
+        {
+          "url": "https://d-origin.co.kr/Works/view/6300288",
+          "label": "Sennok Perfume",
+          "status": "candidate"
+        },
+        {
+          "url": "https://d-origin.co.kr/Works/view/6300289",
+          "label": "Whiff Lean",
+          "status": "candidate"
+        },
+        {
+          "url": "https://d-origin.co.kr/Works/view/6300290",
+          "label": "Trive Sunstick",
+          "status": "candidate"
+        },
+        {
+          "url": "https://d-origin.co.kr/Works/view/6300292",
+          "label": "ORGN Cloud Control Eyeliner",
+          "status": "candidate"
+        },
+        {
+          "url": "https://d-origin.co.kr/Works/view/6300291",
+          "label": "Genierr RE2AL Dual Gua Sha",
+          "status": "candidate"
+        },
+        {
+          "url": "https://d-origin.co.kr/Works/view/6300293",
+          "label": "re:nk Collagen M-shot Ampoule",
+          "status": "candidate"
+        },
+        {
+          "url": "https://d-origin.co.kr/Works/view/6300294",
+          "label": "THOME",
+          "status": "candidate"
+        },
+        {
+          "url": "https://d-origin.co.kr/Works/view/6300295",
+          "label": "ORGN Vintage apple series",
+          "status": "candidate"
+        }
+      ]
+    },
+    "labotory.com": {
+      "homepage": "http://www.labotory.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "http://www.labotory.com/project/?post_type=project&category=space_identity",
+          "label": "Projects",
+          "status": "candidate"
+        },
+        {
+          "url": "http://www.labotory.com/project/tirtir-seong-su-flagship-store/",
+          "label": "TIRTIR Seong su Flagship Store",
+          "status": "candidate"
+        },
+        {
+          "url": "http://www.labotory.com/project/tous-les-jourstlj/",
+          "label": "Tous Les Jours (TLJ)",
+          "status": "candidate"
+        },
+        {
+          "url": "http://www.labotory.com/project/fei/",
+          "label": "FEI",
+          "status": "candidate"
+        },
+        {
+          "url": "http://www.labotory.com/project/musinsa-standard-2/",
+          "label": "MUSINSA STANDARD GANGNAM",
+          "status": "candidate"
+        },
+        {
+          "url": "http://www.labotory.com/project/musinsa-standard/",
+          "label": "MUSINSA STANDARD HONGDAE",
+          "status": "candidate"
+        },
+        {
+          "url": "http://www.labotory.com/project/connect-hyundai-food-center-busan/",
+          "label": "Connect Hyundai Food Center (Busan)",
+          "status": "candidate"
+        },
+        {
+          "url": "http://www.labotory.com/project/the-chapel-at-daechi-wedding-hall/",
+          "label": "Wedding Hall",
+          "status": "candidate"
+        },
+        {
+          "url": "http://www.labotory.com/project/the-chapel-at-daechi-from-lounge-to-corridor/",
+          "label": "From Lounge to Corridor",
+          "status": "candidate"
+        },
+        {
+          "url": "http://www.labotory.com/project/the-hyundai-vip-black-lounge/",
+          "label": "BLACK VIP LOUNGE (Parc 1)",
+          "status": "candidate"
+        },
+        {
+          "url": "http://www.labotory.com/project/the-hyundai-vip-jasmin-lounge/",
+          "label": "JASMIN VIP LOUNGE (Parc 1)",
+          "status": "candidate"
+        },
+        {
+          "url": "http://www.labotory.com/project/the-hyundaisage-vip-lounge/",
+          "label": "SAGE VIP LOUNGE (Parc 1)",
+          "status": "candidate"
+        }
+      ]
+    },
+    "theswna.com": {
+      "homepage": "https://theswna.com/en",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://theswna.com/projects",
+          "label": "Project",
+          "status": "candidate"
+        },
+        {
+          "url": "https://theswna.com/kr/projects",
+          "label": "Project",
+          "status": "candidate"
+        },
+        {
+          "url": "https://theswna.com/en/projects/nest-advanced-design-for-google",
+          "label": "Nest Advanced Design for Google Strategy See More Details",
+          "status": "candidate"
+        },
+        {
+          "url": "https://theswna.com/en/projects/drop-tray-for-fritz-hansen-150th-anniversary-exhibition",
+          "label": "Drop Tray for Fritz Hansen 150th Anniversary Exhibition Objects See More Details",
+          "status": "candidate"
+        },
+        {
+          "url": "https://theswna.com/en/projects/air-purifier-for-jaju",
+          "label": "Air Purifier for Shinsegae JAJU Objects See More Details",
+          "status": "candidate"
+        },
+        {
+          "url": "https://theswna.com/en/projects/ar-glass-advanced-design-for-samsung-electronics",
+          "label": "AR Glasses Advanced Design for Samsung Electronics Strategy See More Details",
+          "status": "candidate"
+        },
+        {
+          "url": "https://theswna.com/en/projects/natural-monochrome-home-appliances-for-sk-magic",
+          "label": "Home Appliance Design Identity for SK magic Objects See More Details",
+          "status": "candidate"
+        },
+        {
+          "url": "https://theswna.com/en/projects/pro-specs-with-swna-seam-26",
+          "label": "PRO-SPECS with SWNA : SEAM 26 Objects See More Details",
+          "status": "candidate"
+        }
+      ]
+    },
+    "ohseven.co.kr": {
+      "homepage": "https://ohseven.co.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://ohseven.co.kr/work/",
+          "label": "works",
+          "status": "candidate"
+        },
+        {
+          "url": "https://ohseven.co.kr/work/SEPIBU",
+          "label": "SEPIBU",
+          "status": "candidate"
+        },
+        {
+          "url": "https://ohseven.co.kr/work/Veganifect",
+          "label": "Veganifect",
+          "status": "candidate"
+        },
+        {
+          "url": "https://ohseven.co.kr/work/holitual",
+          "label": "holitual",
+          "status": "candidate"
+        },
+        {
+          "url": "https://ohseven.co.kr/work/D-D-D",
+          "label": "D.D.D",
+          "status": "candidate"
+        },
+        {
+          "url": "https://ohseven.co.kr/work/Evan-Williams-Highball",
+          "label": "Evan Williams Highball",
+          "status": "candidate"
+        },
+        {
+          "url": "https://ohseven.co.kr/work/OILEX",
+          "label": "OILEX",
+          "status": "candidate"
+        },
+        {
+          "url": "https://ohseven.co.kr/work/bevercity",
+          "label": "bevercity",
+          "status": "candidate"
+        }
+      ]
+    },
+    "owhyworks.com": {
+      "homepage": "https://www.owhyworks.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://www.owhyworks.com/works",
+          "label": "Work",
+          "status": "candidate"
+        }
+      ]
+    },
+    "oftn.kr": {
+      "homepage": "https://oftn.kr/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "everyday-practice.com": {
+      "homepage": "https://everyday-practice.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://everyday-practice.com/2026-seoul-botanic-park-special-exhibition-%e3%80%8aadoring-harmony-interwoven-reflection%e3%80%8b/ ",
+          "label": "2026-seoul-botanic-park-special-exhibition-《adoring-harmony-interwoven-reflection》/ ",
+          "status": "candidate"
+        },
+        {
+          "url": "https://everyday-practice.com/seoul-botanic-park-special-exhibition-our-nature-planetary-coexistence/ ",
+          "label": "seoul-botanic-park-special-exhibition-our-nature-planetary-coexistence/ ",
+          "status": "candidate"
+        },
+        {
+          "url": "https://everyday-practice.com/circuits-of-chance-exhibition-catalogue/ ",
+          "label": "circuits-of-chance-exhibition-catalogue/ ",
+          "status": "candidate"
+        },
+        {
+          "url": "https://everyday-practice.com/suum-project-website/ ",
+          "label": "suum-project-website/ ",
+          "status": "candidate"
+        },
+        {
+          "url": "https://everyday-practice.com/manifesto-of-spring-exhibition-catalogue/ ",
+          "label": "manifesto-of-spring-exhibition-catalogue/ ",
+          "status": "candidate"
+        }
+      ]
+    },
+    "thomas-studio.kr": {
+      "homepage": "https://www.thomas-studio.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://www.thomas-studio.kr/portfolio",
+          "label": "THOMAS STUDIO® Seoul",
+          "status": "candidate"
+        }
+      ]
+    },
+    "keedle.co.kr": {
+      "homepage": "https://keedle.co.kr/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "goldenolive.works": {
+      "homepage": "https://www.goldenolive.works/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://www.goldenolive.works/projects.html",
+          "label": "PROJECTS",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.goldenolive.works/index.html",
+          "label": "OFFICIAL@GOLDENOLIVE.WORKS",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.goldenolive.works/work-marvel.html",
+          "label": "work-marvel.html",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.goldenolive.works/work-ddp.html",
+          "label": "work-ddp.html",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.goldenolive.works/work-sony.html",
+          "label": "work-sony.html",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.goldenolive.works/work-bts.html",
+          "label": "work-bts.html",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.goldenolive.works/work-svt.html",
+          "label": "세븐틴 THE YAKUSOKU ROOM",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.goldenolive.works/work-ck.html",
+          "label": "오끼뜨 × 창억떡 성수 팝업",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.goldenolive.works/work-lime.html",
+          "label": "광명시 청년의 날 LIME 부스",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.goldenolive.works/work-curry.html",
+          "label": "디즈니+ 스테픈 커리 시사회",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.goldenolive.works/work-gesture.html",
+          "label": "GESTURE PHOTO",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.goldenolive.works/work-cyber.html",
+          "label": "CYBERDECK",
+          "status": "candidate"
+        }
+      ]
+    },
+    "gdc.or.kr": {
+      "homepage": "https://www.gdc.or.kr/index.do?S=S01",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://www.gdc.or.kr/contents.do?S=S01&M=0106050000",
+          "label": "광주 산업화디자인 프로젝트",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.gdc.or.kr/contents.do?S=S01&M=0201040000",
+          "label": "전시장(Ⅰ,Ⅱ)",
+          "status": "candidate"
+        }
+      ]
+    },
+    "grotto.seoul.kr": {
+      "homepage": "https://grotto.seoul.kr/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "designshower.com": {
+      "homepage": "https://designshower.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "litt.ly": {
+      "homepage": "https://litt.ly/",
+      "status": "unreachable",
+      "candidates": [],
+      "http_status": 301
+    },
+    "ninefive.com": {
+      "homepage": "https://www.ninefive.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "kr.linkedin.com": {
+      "homepage": "https://kr.linkedin.com/",
+      "status": "robots_unavailable_or_disallowed",
+      "candidates": []
+    },
+    "knotknot.co.kr": {
+      "homepage": "https://www.knotknot.co.kr/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "nelna.shop": {
+      "homepage": "https://nelna.shop/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "napsandknives.com": {
+      "homepage": "https://www.napsandknives.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://www.napsandknives.com/product/lookbook.html?cate_no=47",
+          "label": "Archive",
+          "status": "candidate"
+        }
+      ]
+    },
+    "lunettel.com": {
+      "homepage": "https://www.lunettel.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "davichmarket.com": {
+      "homepage": "https://www.davichmarket.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://www.davichmarket.com/normal-exhibition",
+          "label": "기획전",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.davichmarket.com/normal-exhibition/226",
+          "label": "DAVICH FESTA 다빛데이 안경부터 콘택트렌즈까지! 혜택이 팡팡🎉",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.davichmarket.com/normal-exhibition/94",
+          "label": "예약방법",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.davichmarket.com/normal-exhibition/228",
+          "label": "normal-exhibition/228",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.davichmarket.com/normal-exhibition/219",
+          "label": "normal-exhibition/219",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.davichmarket.com/normal-exhibition/220",
+          "label": "normal-exhibition/220",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.davichmarket.com/normal-exhibition/221",
+          "label": "normal-exhibition/221",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.davichmarket.com/normal-exhibition/215",
+          "label": "normal-exhibition/215",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.davichmarket.com/normal-exhibition/185",
+          "label": "normal-exhibition/185",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.davichmarket.com/normal-exhibition/200",
+          "label": "normal-exhibition/200",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.davichmarket.com/normal-exhibition/140",
+          "label": "normal-exhibition/140",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.davichmarket.com/normal-exhibition/119",
+          "label": "normal-exhibition/119",
+          "status": "candidate"
+        }
+      ]
+    },
+    "davich.com": {
+      "homepage": "https://davich.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "dasoop.com": {
+      "homepage": "http://www.dasoop.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "p-damda.com": {
+      "homepage": "https://p-damda.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://p-damda.com/portfolio/",
+          "label": "박스제작 포트폴리오",
+          "status": "candidate"
+        }
+      ]
+    },
+    "didshow.daegu.ac.kr": {
+      "homepage": "http://didshow.daegu.ac.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "http://didshow.daegu.ac.kr/bbs/board.php?bo_table=gallery",
+          "label": "PROJECTS",
+          "status": "candidate"
+        }
+      ]
+    },
+    "duitproject.kr": {
+      "homepage": "https://www.duitproject.kr/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "designmeaning.creatorlink.net": {
+      "homepage": "https://designmeaning.creatorlink.net/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://designmeaning.creatorlink.net/WORKS",
+          "label": "WORKS",
+          "status": "candidate"
+        }
+      ]
+    },
+    "designwing.co.kr": {
+      "homepage": "https://designwing.co.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://designwing.co.kr/product/detail.html?product_no=236&cate_no=1&display_group=3",
+          "label": "상품명 : 전시회 판촉물 굿즈 기념품 캐릭터 부채 제작하기",
+          "status": "candidate"
+        }
+      ]
+    },
+    "designssac.co.kr": {
+      "homepage": "https://www.designssac.co.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://www.designssac.co.kr/work",
+          "label": "WORK",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.designssac.co.kr/work/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=172423025&t=board&category=5ifGggo612",
+          "label": "work",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.designssac.co.kr/work/?q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6Mzt9&bmode=view&idx=172443295&t=board",
+          "label": "work",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.designssac.co.kr/work/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=173282025&t=board",
+          "label": "work",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.designssac.co.kr/work/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=172939816&t=board&category=5ifGggo612",
+          "label": "work",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.designssac.co.kr/work/?q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjc6ImtleXdvcmQiO3M6NDoic29tZSI7fQ%3D%3D&bmode=view&idx=172443295&t=board",
+          "label": "work",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.designssac.co.kr/work/?q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjc6ImtleXdvcmQiO3M6NDoic29ubyI7fQ%3D%3D&bmode=view&idx=172533387&t=board",
+          "label": "work",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.designssac.co.kr/work/?q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjc6ImtleXdvcmQiO3M6NzoiaGVhbGluZyI7fQ%3D%3D&bmode=view&idx=172403255&t=board",
+          "label": "work",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.designssac.co.kr/work/?q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjc6ImtleXdvcmQiO3M6NjoiaW5jZWxsIjt9&bmode=view&idx=172624988&t=board",
+          "label": "work",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.designssac.co.kr/work/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=172423025&t=board",
+          "label": "work",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.designssac.co.kr/work/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=172939816&t=board",
+          "label": "work",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.designssac.co.kr/PROJECTREQUEST",
+          "label": "START A PROJECT",
+          "status": "candidate"
+        }
+      ]
+    },
+    "wrapsboh.com": {
+      "homepage": "https://wrapsboh.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "soshyety.shop": {
+      "homepage": "https://www.soshyety.shop/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "liberteliving.co.kr": {
+      "homepage": "https://liberteliving.co.kr/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "rysmstudio.com": {
+      "homepage": "https://www.rysmstudio.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "lindapro.cz": {
+      "homepage": "https://www.lindapro.cz/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "cz.linkedin.com": {
+      "homepage": "https://cz.linkedin.com/",
+      "status": "robots_unavailable_or_disallowed",
+      "candidates": []
+    },
+    "marshmallowtrampoline.com": {
+      "homepage": "https://www.marshmallowtrampoline.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "macogroup.kr": {
+      "homepage": "https://macogroup.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://macogroup.kr/works",
+          "label": "WORKS",
+          "status": "candidate"
+        }
+      ]
+    },
+    "mothwstudio.com": {
+      "homepage": "https://mothwstudio.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://mothwstudio.com/002",
+          "label": "002. FLI ARCHIVE IDENTITY",
+          "status": "candidate"
+        }
+      ]
+    },
+    "mhom-ent.kr": {
+      "homepage": "https://mhom-ent.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://mhom-ent.kr/board/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4/8",
+          "label": "포트폴리오",
+          "status": "candidate"
+        }
+      ]
+    },
+    "munanist.com": {
+      "homepage": "http://munanist.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "tycc.or.kr": {
+      "homepage": "https://tycc.or.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://tycc.or.kr/cultural-archive/",
+          "label": "통영예술아카이빙",
+          "status": "candidate"
+        }
+      ]
+    },
+    "ado-mino.com": {
+      "homepage": "https://ado-mino.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://ado-mino.com/products/tb9rqubpnf6q",
+          "label": "NEW COLLECTION 신상품을 통해 다가오는 시즌을 미리 준비해보세요.",
+          "status": "candidate"
+        }
+      ]
+    },
+    "bokit.co.kr": {
+      "homepage": "https://bokit.co.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://bokit.co.kr/board/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4/12%7D",
+          "label": "PORTFOLIO",
+          "status": "candidate"
+        },
+        {
+          "url": "https://bokit.co.kr/board/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4/12",
+          "label": "PORTFOLIO",
+          "status": "candidate"
+        }
+      ]
+    },
+    "vivalorre.com": {
+      "homepage": "https://www.vivalorre.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://www.vivalorre.com/20",
+          "label": "EVER HEART COLLECTION",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.vivalorre.com/45529460",
+          "label": "SOIREE COLLECTION",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.vivalorre.com/69850040",
+          "label": "LUMIERE COLLECTION",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.vivalorre.com/21",
+          "label": "RUBAN COLLECTION",
+          "status": "candidate"
+        }
+      ]
+    },
+    "visteller.com": {
+      "homepage": "https://www.visteller.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "petitfactory.net": {
+      "homepage": "http://www.petitfactory.net/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "http://www.petitfactory.net/project",
+          "label": "PROJECT",
+          "status": "candidate"
+        }
+      ]
+    },
+    "petitfactory.co.kr": {
+      "homepage": "https://www.petitfactory.co.kr/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "socksmith.kr": {
+      "homepage": "https://www.socksmith.kr/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "sukchulmok.com": {
+      "homepage": "http://www.sukchulmok.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "charadeshow.com": {
+      "homepage": "https://charadeshow.com/",
+      "status": "robots_unavailable_or_disallowed",
+      "candidates": []
+    },
+    "drive.google.com": {
+      "homepage": "https://drive.google.com/",
+      "status": "unreachable",
+      "candidates": [],
+      "http_status": 302
+    },
+    "sonkkeutbee.co.kr": {
+      "homepage": "https://www.sonkkeutbee.co.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://www.sonkkeutbee.co.kr/board/magazine/list.html?board_no=4",
+          "label": "EXHIBITION",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.sonkkeutbee.co.kr/board/magazine/read.html?no=292&board_no=12",
+          "label": "[손끋비 여섯번째 전시회]2025꿀벌보호캠페인 꿀벌을 위한 한걸음~!!",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.sonkkeutbee.co.kr/board/magazine/read.html?no=291&board_no=12",
+          "label": "[손끋비 다섯번째 전시회]2024 꿀벌과함께하는 지속가능한소비 꿀벌을 위한 한걸음~!!",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.sonkkeutbee.co.kr/board/magazine/read.html?no=253&board_no=12",
+          "label": "[손끋비 네 번째 전시회]2023 꿀벌 생태계 위해 흙에서 씨앗으로 환경캠페인",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.sonkkeutbee.co.kr/board/magazine/read.html?no=252&board_no=12",
+          "label": "[손끋비 세 번째 전시회] Natural Circle 환경전시회(2022)",
+          "status": "candidate"
+        }
+      ]
+    },
+    "sulsulrecipe.com": {
+      "homepage": "https://www.sulsulrecipe.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "shellang.kr": {
+      "homepage": "https://shellang.kr/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "studioogru.com": {
+      "homepage": "https://studioogru.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://studioogru.com/01",
+          "label": "디자인 스튜디오 오그루 프로젝트를 보실 수 있습니다",
+          "status": "candidate"
+        }
+      ]
+    },
+    "thesserpe.com": {
+      "homepage": "https://thesserpe.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://thesserpe.com/projectrobe",
+          "label": "01 - PROJECT ROBE",
+          "status": "candidate"
+        },
+        {
+          "url": "https://thesserpe.com/69",
+          "label": "SHOW ARCHIVE",
+          "status": "candidate"
+        }
+      ]
+    },
+    "miiseum.com": {
+      "homepage": "https://miiseum.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://miiseum.com/portfolio/",
+          "label": "실적",
+          "status": "candidate"
+        },
+        {
+          "url": "https://miiseum.com/portfolio/welfare-stress-free/",
+          "label": "복지관 스트레스프리 공간조성",
+          "status": "candidate"
+        }
+      ]
+    },
+    "rla.kr": {
+      "homepage": "https://www.rla.kr/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "beautifulstore.org": {
+      "homepage": "https://www.beautifulstore.org/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "arthands.co.kr": {
+      "homepage": "https://www.arthands.co.kr/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "additable.shop": {
+      "homepage": "https://www.additable.shop/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "aunog.com": {
+      "homepage": "https://www.aunog.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "underthing.kr": {
+      "homepage": "https://www.underthing.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://www.underthing.kr/shop/big_section.php?cno1=1046",
+          "label": "Archive",
+          "status": "candidate"
+        }
+      ]
+    },
+    "onheuk.kr": {
+      "homepage": "https://onheuk.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://onheuk.kr/projects",
+          "label": "실제 공간 사례 보기 →",
+          "status": "candidate"
+        }
+      ]
+    },
+    "studio-oase.net": {
+      "homepage": "https://www.studio-oase.net/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://www.studio-oase.net/projects",
+          "label": "Projects",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.studio-oase.net/projects/blujaesminn",
+          "label": "projects/blujaesminn",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.studio-oase.net/projects/olabs-branding",
+          "label": "projects/olabs-branding",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.studio-oase.net/projects/olabs-vmd",
+          "label": "projects/olabs-vmd",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.studio-oase.net/projects/onritual-vmd",
+          "label": "projects/onritual-vmd",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.studio-oase.net/projects/onritual-beauty-photography",
+          "label": "projects/onritual-beauty-photography",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.studio-oase.net/projects/lowback",
+          "label": "projects/lowback",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.studio-oase.net/projects/somecream",
+          "label": "projects/somecream",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.studio-oase.net/projects/flavon",
+          "label": "projects/flavon",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.studio-oase.net/projects/onritual-christmas",
+          "label": "projects/onritual-christmas",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.studio-oase.net/projects/onritual-%EC%B6%94%EC%84%9D-promotion",
+          "label": "projects/onritual-추석-promotion",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.studio-oase.net/projects/desimone-contents-2026",
+          "label": "projects/desimone-contents-2026",
+          "status": "candidate"
+        }
+      ]
+    },
+    "o-check.net": {
+      "homepage": "https://www.o-check.net/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "yulimcover.com": {
+      "homepage": "https://yulimcover.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://yulimcover.com/collections/materials",
+          "label": "Materials",
+          "status": "candidate"
+        },
+        {
+          "url": "https://yulimcover.com/collections/projects",
+          "label": "Projects",
+          "status": "candidate"
+        },
+        {
+          "url": "https://yulimcover.com/collections/rdcv",
+          "label": "RDCV590",
+          "status": "candidate"
+        },
+        {
+          "url": "https://yulimcover.com/collections/cloto",
+          "label": "CLOTO50",
+          "status": "candidate"
+        },
+        {
+          "url": "https://yulimcover.com/collections/pearl-tex",
+          "label": "PEARL-TEX16",
+          "status": "candidate"
+        },
+        {
+          "url": "https://yulimcover.com/collections/nubelle-1",
+          "label": "NUBELLE48",
+          "status": "candidate"
+        },
+        {
+          "url": "https://yulimcover.com/collections/re-skin",
+          "label": "RE:SKIN18",
+          "status": "candidate"
+        },
+        {
+          "url": "https://yulimcover.com/collections/allumier",
+          "label": "ALLUMIER18",
+          "status": "candidate"
+        },
+        {
+          "url": "https://yulimcover.com/collections/spectura",
+          "label": "SPECTURA69",
+          "status": "candidate"
+        },
+        {
+          "url": "https://yulimcover.com/collections/rainbow",
+          "label": "RAINBOW75",
+          "status": "candidate"
+        },
+        {
+          "url": "https://yulimcover.com/collections/mauvine",
+          "label": "MAUVINE42",
+          "status": "candidate"
+        },
+        {
+          "url": "https://yulimcover.com/collections/mabel",
+          "label": "MABEL43",
+          "status": "candidate"
+        }
+      ]
+    },
+    "lhyceramic.myportfolio.com": {
+      "homepage": "https://lhyceramic.myportfolio.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://lhyceramic.myportfolio.com/work",
+          "label": "작품",
+          "status": "candidate"
+        }
+      ]
+    },
+    "kimseonggohn.com": {
+      "homepage": "https://www.kimseonggohn.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "chorokdongsaek.com": {
+      "homepage": "http://www.chorokdongsaek.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "http://www.chorokdongsaek.com/ABOUTAU",
+          "label": "대표 작업물",
+          "status": "candidate"
+        },
+        {
+          "url": "http://www.chorokdongsaek.com/33",
+          "label": "작업물",
+          "status": "candidate"
+        }
+      ]
+    },
+    "karayoung.com": {
+      "homepage": "https://www.karayoung.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://www.karayoung.com/%7B",
+          "label": "{#item} INCENSE COLLABO 1년 넘게 기억나는 향기 프로젝트 PARTNERS 특별한 공간에 카라영을 함께 진열하세요",
+          "status": "candidate"
+        }
+      ]
+    },
+    "kove-seoul.com": {
+      "homepage": "https://kove-seoul.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://kove-seoul.com/lookbook/lookbook.html?cate_no=42",
+          "label": "COLLECTION",
+          "status": "candidate"
+        }
+      ]
+    },
+    "compositionstudio.kr": {
+      "homepage": "https://www.compositionstudio.kr/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "cutpressstaple.com": {
+      "homepage": "https://cutpressstaple.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://cutpressstaple.com/board/gallery/list.html?board_no=8",
+          "label": "portfolio",
+          "status": "candidate"
+        }
+      ]
+    },
+    "esstyle.co.kr": {
+      "homepage": "https://www.esstyle.co.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://www.esstyle.co.kr/WORK",
+          "label": "WORK",
+          "status": "candidate"
+        }
+      ]
+    },
+    "cobaltcoop.com": {
+      "homepage": "https://cobaltcoop.com/",
+      "status": "unreachable",
+      "candidates": [],
+      "http_status": 302
+    },
+    "mulebykliodesign.com": {
+      "homepage": "https://www.mulebykliodesign.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "kishcave.kr": {
+      "homepage": "https://kishcave.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://kishcave.kr/24",
+          "label": "Collection",
+          "status": "candidate"
+        },
+        {
+          "url": "https://kishcave.kr/journal",
+          "label": "Circle of Light_A Prayer2026 f/w collection",
+          "status": "candidate"
+        }
+      ]
+    },
+    "kimmming-studio.com": {
+      "homepage": "https://kimmming-studio.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://kimmming-studio.com/board/event/12",
+          "label": "PROJECT",
+          "status": "candidate"
+        }
+      ]
+    },
+    "keepitinaset.com": {
+      "homepage": "https://keepitinaset.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "toso.kr": {
+      "homepage": "https://toso.kr/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "patternflow.work": {
+      "homepage": "https://patternflow.work/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://patternflow.work/roadmap",
+          "label": "Project map ↗",
+          "status": "candidate"
+        }
+      ]
+    },
+    "fefehaus.com": {
+      "homepage": "https://www.fefehaus.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://www.fefehaus.com/Project",
+          "label": "Project",
+          "status": "candidate"
+        }
+      ]
+    },
+    "tender-fabric-049789.framer.app": {
+      "homepage": "https://tender-fabric-049789.framer.app/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "akei.shop": {
+      "homepage": "https://akei.shop/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "pig-lab.com": {
+      "homepage": "https://www.pig-lab.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://www.pig-lab.com/project",
+          "label": "PROJECT",
+          "status": "candidate"
+        }
+      ]
+    },
+    "poq.kr": {
+      "homepage": "https://www.poq.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://www.poq.kr/lookbook2/list.html?cate_no=67",
+          "label": "Archive",
+          "status": "candidate"
+        }
+      ]
+    },
+    "dream-gream.co.kr": {
+      "homepage": "https://dream-gream.co.kr/",
+      "status": "robots_unavailable_or_disallowed",
+      "candidates": []
+    },
+    "habit-us.kr": {
+      "homepage": "https://habit-us.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://habit-us.kr/project",
+          "label": "project",
+          "status": "candidate"
+        }
+      ]
+    },
+    "heyc-story.com": {
+      "homepage": "https://heyc-story.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://heyc-story.com/bbs/board.php?bo_table=project",
+          "label": "Project",
+          "status": "candidate"
+        },
+        {
+          "url": "https://heyc-story.com/bbs/board.php?bo_table=project&wr_id=40",
+          "label": "친환경 소재로 아이들의꿈과 개성을 지켜요, 스포크가드 프로젝트",
+          "status": "candidate"
+        },
+        {
+          "url": "https://heyc-story.com/bbs/board.php?bo_table=project&wr_id=39",
+          "label": "친환경 소재로 아이들의 꿈과 개성을 지켜요, 스포크가드 프로젝트",
+          "status": "candidate"
+        },
+        {
+          "url": "https://heyc-story.com/bbs/board.php?bo_table=project&wr_id=38",
+          "label": "친환경 소재로 아이들의 꿈과 개성을 지켜요, 스포크 가드 프로젝트",
+          "status": "candidate"
+        }
+      ]
+    },
+    "sidi.hongik.ac.kr": {
+      "homepage": "https://sidi.hongik.ac.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://sidi.hongik.ac.kr/archive",
+          "label": "기록",
+          "status": "candidate"
+        },
+        {
+          "url": "https://sidi.hongik.ac.kr/event",
+          "label": "전시/행사",
+          "status": "candidate"
+        }
+      ]
+    },
+    "heedagarden.com": {
+      "homepage": "https://heedagarden.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://heedagarden.com/work",
+          "label": "WORK",
+          "status": "candidate"
+        }
+      ]
+    },
+    "onlymoment.kr": {
+      "homepage": "https://onlymoment.kr/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "greenwaycourt.com": {
+      "homepage": "https://greenwaycourt.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "fabor.kr": {
+      "homepage": "https://fabor.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://fabor.kr/works/moire-light.html",
+          "label": "works/moire-light.html",
+          "status": "candidate"
+        },
+        {
+          "url": "https://fabor.kr/works/gadak-light.html",
+          "label": "works/gadak-light.html",
+          "status": "candidate"
+        },
+        {
+          "url": "https://fabor.kr/works/jogakbo-lamp.html",
+          "label": "works/jogakbo-lamp.html",
+          "status": "candidate"
+        },
+        {
+          "url": "https://fabor.kr/works/moon-mobile.html",
+          "label": "works/moon-mobile.html",
+          "status": "candidate"
+        },
+        {
+          "url": "https://fabor.kr/works/breathroom.html",
+          "label": "works/breathroom.html",
+          "status": "candidate"
+        },
+        {
+          "url": "https://fabor.kr/0and1/works.html",
+          "label": "전시 〈0과1 사이에서〉 ↗",
+          "status": "candidate"
+        },
+        {
+          "url": "https://fabor.kr/works/moving-patterns.html",
+          "label": "작업 기록 ↗",
+          "status": "candidate"
+        }
+      ]
+    },
+    "studiopcpc.com": {
+      "homepage": "https://studiopcpc.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "mondkim.com": {
+      "homepage": "https://www.mondkim.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://www.mondkim.com/rose-in-flux.html",
+          "label": "Exhibitions",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.mondkim.com/projects.html",
+          "label": "WORKS",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.mondkim.com/projects.html?type=collaboration",
+          "label": "콜라보",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.mondkim.com/works/casetifyxmondkim3.html",
+          "label": "CASETiFY × MOND KIM 고양이의 상상 속 모험을 담은 테크 액세서리 컬렉션.",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.mondkim.com/works/lenovo-rose-study.html",
+          "label": "Lenovo · ROSE STUDY 검은 장미 원화와 AI, 관객 참여를 연결한 캠페인.",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.mondkim.com/works/nike-jtbc-collab-logo.html",
+          "label": "works/nike-jtbc-collab-logo.html",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.mondkim.com/works/hera-beauty.html",
+          "label": "works/hera-beauty.html",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.mondkim.com/works/lotte-hotel-seoul.html",
+          "label": "works/lotte-hotel-seoul.html",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.mondkim.com/works/adobe-korea.html",
+          "label": "works/adobe-korea.html",
+          "status": "candidate"
+        },
+        {
+          "url": "https://www.mondkim.com/works/beauty-plus.html",
+          "label": "works/beauty-plus.html",
+          "status": "candidate"
+        }
+      ]
+    },
+    "mondkimedition.com": {
+      "homepage": "https://www.mondkimedition.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "studiodustdust.com": {
+      "homepage": "https://studiodustdust.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://studiodustdust.com/animate-project",
+          "label": "Animate Project",
+          "status": "candidate"
+        }
+      ]
+    },
+    "thewhitecladpeople.com": {
+      "homepage": "https://thewhitecladpeople.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://thewhitecladpeople.com/Exhibitions",
+          "label": "전시",
+          "status": "candidate"
+        },
+        {
+          "url": "https://thewhitecladpeople.com/Projects",
+          "label": "프로젝트",
+          "status": "candidate"
+        }
+      ]
+    },
+    "graftmen.com": {
+      "homepage": "https://graftmen.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "studioaaroc.com": {
+      "homepage": "https://studioaaroc.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://studioaaroc.com/product/campainlist.html?cate_no=26",
+          "label": "COLLECTION",
+          "status": "candidate"
+        }
+      ]
+    },
+    "newgreyform.com": {
+      "homepage": "https://newgreyform.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://newgreyform.com/projects",
+          "label": "projects",
+          "status": "candidate"
+        }
+      ]
+    },
+    "leesngjin.com": {
+      "homepage": "https://leesngjin.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "in-betweenx.site": {
+      "homepage": "https://www.in-betweenx.site/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "jancheest.com": {
+      "homepage": "https://www.jancheest.com/kr",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "deniq.co.kr": {
+      "homepage": "https://www.deniq.co.kr/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "ezpzlaboratory.com": {
+      "homepage": "https://ezpzlaboratory.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://ezpzlaboratory.com/work",
+          "label": "Work",
+          "status": "candidate"
+        }
+      ]
+    },
+    "owswall.com": {
+      "homepage": "https://owswall.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    },
+    "design.co.kr": {
+      "homepage": "https://design.co.kr/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://design.co.kr/top_category/project/",
+          "label": "Project",
+          "status": "candidate"
+        },
+        {
+          "url": "https://design.co.kr/exhibition-type/graduation-show/",
+          "label": "School Show",
+          "status": "candidate"
+        },
+        {
+          "url": "https://design.co.kr/category/exhibition/",
+          "label": "Exhibition",
+          "status": "candidate"
+        },
+        {
+          "url": "https://design.co.kr/young-portfolio/%eb%ac%b4%ec%95%84%eb%a0%88-%eb%9e%a8%ed%94%84-%ec%ba%94%ed%8b%b8%eb%a0%88%eb%b2%84/",
+          "label": "young-portfolio/무아레-램프-캔틸레버",
+          "status": "candidate"
+        },
+        {
+          "url": "https://design.co.kr/young-portfolio/%ec%98%a5%ec%b6%98-%ec%83%89%eb%8f%99-%eb%b2%a0%ea%b0%9c/",
+          "label": "young-portfolio/옥춘-색동-베개",
+          "status": "candidate"
+        },
+        {
+          "url": "https://design.co.kr/young-portfolio/unbound-04/",
+          "label": "young-portfolio/unbound-04",
+          "status": "candidate"
+        },
+        {
+          "url": "https://design.co.kr/young-portfolio/backless-chair/",
+          "label": "young-portfolio/backless-chair",
+          "status": "candidate"
+        },
+        {
+          "url": "https://design.co.kr/young-portfolio/%ec%98%a4%eb%8a%91-l%eb%9d%bc%ec%9d%b8%ec%8a%a4%eb%b0%88-%ec%8b%9c%eb%a6%ac%ec%a6%88/",
+          "label": "young-portfolio/오늑-l라인스밈-시리즈",
+          "status": "candidate"
+        },
+        {
+          "url": "https://design.co.kr/young-portfolio/ashard-02/",
+          "label": "young-portfolio/ashard-02",
+          "status": "candidate"
+        },
+        {
+          "url": "https://design.co.kr/young-portfolio/belight-traffic-light-to-give-hope/",
+          "label": "young-portfolio/belight-traffic-light-to-give-hope",
+          "status": "candidate"
+        },
+        {
+          "url": "https://design.co.kr/young-portfolio/%eb%b9%9b%ed%8b%80%eb%8b%a4/",
+          "label": "young-portfolio/빛틀다",
+          "status": "candidate"
+        },
+        {
+          "url": "https://design.co.kr/young-portfolio/%eb%9d%bc%ec%9a%b4%eb%94%94%eb%93%9c/",
+          "label": "young-portfolio/라운디드",
+          "status": "candidate"
+        }
+      ]
+    },
+    "komoseoul.com": {
+      "homepage": "https://komoseoul.com/",
+      "status": "candidates_found",
+      "candidates": [
+        {
+          "url": "https://komoseoul.com/product/lookbook.html?cate_no=54",
+          "label": "COLLECTION",
+          "status": "candidate"
+        }
+      ]
+    },
+    "ilmiworks.com": {
+      "homepage": "https://ilmiworks.com/",
+      "status": "no_project_links_found",
+      "candidates": []
+    }
+  },
+  "site_statuses": {
+    "candidates_found": 59,
+    "no_project_links_found": 48,
+    "unreachable": 3,
+    "robots_unavailable_or_disallowed": 4
+  }
+}

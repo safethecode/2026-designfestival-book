@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "patternflow",
+    "source_url": "https://patternflow.work/inside/seunghun-sdf-seoul",
+    "images": [
+      {
+        "path": "data/fill-work-images-b/pattern-sdf.jpg",
+        "url": "https://patternflow.work/builds/sdf/playing.jpg",
+        "credit": "패턴플로우 · 2026 서울디자인페스티벌"
+      },
+      {
+        "path": "data/fill-work-images-b/pattern-ddp.jpg",
+        "url": "https://patternflow.work/builds/ddp/pedestal.jpg",
+        "credit": "패턴플로우 · 서울디자인위크"
+      },
+      {
+        "path": "data/fill-work-images-b/pattern-hongdae.jpg",
+        "url": "https://patternflow.work/builds/hongdae/decks.jpg",
+        "credit": "패턴플로우 · 홍대 설치"
+      }
+    ]
+  },
+  {
+    "slug": "dream-gream-3",
+    "source_url": "https://dream-gream.co.kr/documents/354",
+    "images": [
+      {
+        "path": "data/fill-work-images-b/dream-aving-1.jpg",
+        "url": "https://cdn.kr.aving.net/news/photo/202611/1817550_788544_2727.jpg",
+        "credit": "한성자동차 제공 · 2026 서울디자인페스티벌"
+      },
+      {
+        "path": "data/fill-work-images-b/dream-mentor-3.jpg",
+        "url": "https://s3.ap-northeast-2.amazonaws.com/dreamgream/r1pXr1uoFl4Y6L0W4FKjdipOHYOKeKgGqPzNUs8Y.png",
+        "credit": "드림그림 · 여래 작가 멘토링"
+      }
+    ]
+  },
+  {
+    "slug": "leesubin",
+    "source_url": "https://seoul.designfestival.co.kr/exhibitor/leesubin/",
+    "images": [
+      {
+        "path": "data/fill-work-images-b/lee-unbound-chair.jpg",
+        "url": "https://seoul.designfestival.co.kr/wp-content/uploads/2026/11/square_wide_clean.jpg",
+        "credit": "이수빈 · 서울디자인페스티벌"
+      }
+    ]
+  }
+]
