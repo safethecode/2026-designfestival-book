@@ -2,6 +2,8 @@
 
 제25회 서울디자인페스티벌 참가사와 작업을 모은 가로 265 × 180 mm 편집본. 참가사와 서울디자인스팟마다 한 페이지를 배정했다. 오른쪽 아래에 설명 칸을 두고, 사진 비율과 장수에 맞춰 작업 사진을 배치했다. 목차 다음 한 페이지에는 참가사 이름을 모았다. 목차에서 섹션 표지를, 참가사 목록과 북마크에서 각 페이지를 바로 열 수 있다.
 
+<a href="downloads/sdf-2026-book.pdf?raw=1"><img src="downloads/download-button.png" width="258" height="48" alt="기록집 PDF 다운로드"></a>
+
 - [공식 참가사 목록](https://seoul.designfestival.co.kr/exhibitor/?_sdf_year=2026)
 - [서울디자인스팟 2026 전체 지도](https://p.heypop.kr/curation/ys2enj)
 
